@@ -1,0 +1,38 @@
+name: Refresh channel data
+on:
+  schedule:
+    - cron: "17 10 * * 1" # Mondays, 10:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - name: Get the latest database
+        run: git clone --quiet --depth 1 https://github.com/iptv-org/database.git "$RUNNER_TEMP/database"
+      - name: Rebuild the data files
+        run: python3 -I scripts/build.py "$RUNNER_TEMP/database"
+      - name: Save the changes
+        id: save
+        run: |
+          git add -- *.csv updated.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh channel data"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      # Pushes made by a workflow do not republish the site, so ask for it
+      - name: Republish the site
+        if: steps.save.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

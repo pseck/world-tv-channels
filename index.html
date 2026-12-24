@@ -91,7 +91,7 @@ footer{background:var(--band);color:#fff;margin-top:36px;padding-block:24px;font
 <p>Different spellings and units of the same company are merged. Open an owner to see every name that was folded in. Skydance combines Paramount and Warner Bros. Discovery, whose <a href="https://www.cnbc.com/2026/10/06/paramount-wbd-deal-timeline.html">merger closed on October 6, 2026</a>. Canal+ includes MultiChoice, <a href="https://www.itweb.co.za/article/all-set-for-multichoice-delisting/G98YdMLG1BR7X2PD">bought out in December 2025</a>. Nexstar and Tegna stay separate because <a href="https://www.npr.org/2026/04/14/nx-s1-5782043/nexstar-tegna-local-tv-deal-lawsuit-antitrust">their merger was challenged in court</a>.</p>
 <p>These are counts of channels, not viewers or revenue. Smaller companies may still appear under more than one name.</p></div></div>
 </main>
-<footer><div class="w"><p>Data: <a href="https://github.com/iptv-org/database">iptv-org/database</a>, a volunteer-run public domain project, copied on December 24, 2026. Closed and adult channels are left out.</p><p>Counts show what volunteers have catalogued, not every channel on air, and some details may be out of date. This page has no streams or schedules; website links go to the address listed for each channel.</p></div></footer>
+<footer><div class="w"><p>Data: <a href="https://github.com/iptv-org/database">iptv-org/database</a>, a volunteer-run public domain project, copied on <span id="date">December 24, 2026</span> and refreshed weekly. Closed and adult channels are left out.</p><p>Counts show what volunteers have catalogued, not every channel on air, and some details may be out of date. This page has no streams or schedules; website links go to the address listed for each channel.</p></div></footer>
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),fmt=n=>n.toLocaleString('en-US');
@@ -181,6 +181,7 @@ const start=async d=>{try{await load()}catch(e){$('lead').textContent='The chann
   $('side').onclick=e=>{const b=e.target.closest('[data-f]');if(b)set({[b.dataset.f]:b.dataset.v})};
   addEventListener('hashchange',()=>{if(location.hash==='#owners')set({view:'owners'});else set({view:'channels',country:hash()})});
 };
+get('updated.json').then(r=>r.json()).then(u=>{const [y,m,d]=u.date.split('-').map(Number);$('date').textContent=new Date(y,m-1,d).toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'})}).catch(()=>{});
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({S}));
 hot?.ready?hot.ready(start):start(hot?.data??{});
 }
