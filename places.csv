@@ -1,0 +1,2452 @@
+code,name,region,country
+ALFIE,Fier,Fier,AL
+AR-A,Salta,,AR
+AR-B,Buenos Aires,,AR
+AR-C,Ciudad Autonoma de Buenos Aires,,AR
+AR-E,Entre Rios,,AR
+AR-F,La Rioja,,AR
+AR-H,Chaco,,AR
+AR-J,San Juan,,AR
+AR-K,Catamarca,,AR
+AR-L,La Pampa,,AR
+AR-M,Mendoza,,AR
+AR-N,Misiones,,AR
+AR-Q,Neuquén,,AR
+AR-R,Rio Negro,,AR
+AR-S,Santa Fe,,AR
+AR-T,Tucuman,,AR
+AR-U,Chubut,,AR
+AR-V,Tierra del Fuego,,AR
+AR-X,Cordoba,,AR
+AR-Y,Jujuy,,AR
+AR-Z,Santa Cruz,,AR
+ARAFA,San Rafael,Mendoza,AR
+ARAOL,Paso de los Libres,Corrientes,AR
+ARBCA,Balcarce,Buenos Aires,AR
+ARBHI,Bahía Blanca,Buenos Aires,AR
+ARCNQ,Corrientes,Corrientes,AR
+ARCOR,Córdoba,Cordoba,AR
+ARCRR,Ceres,Santa Fe,AR
+ARCRY,Colonia Caroya,Cordoba,AR
+ARCSS,Chabás,Santa Fe,AR
+ARCUE,Caucete,San Juan,AR
+AREEA,Ensenada,Buenos Aires,AR
+ARELO,Eldorado,Misiones,AR
+AREQS,Esquel,Chubut,AR
+ARFAM,Famaillá,Tucuman,AR
+ARFMA,Formosa,Formosa,AR
+ARGMA,General Madariaga,Buenos Aires,AR
+ARIRJ,La Rioja,La Rioja,AR
+ARJNI,Junín,Buenos Aires,AR
+ARJPT,Pico Truncado,Santa Cruz,AR
+ARLHS,Las Heras,Santa Cruz,AR
+ARLNS,Lanús,Buenos Aires,AR
+ARLPG,La Plata,Buenos Aires,AR
+ARLUJ,Luján,Buenos Aires,AR
+ARLUQ,San Luis,San Luis,AR
+ARMDQ,Mar del Plata,Buenos Aires,AR
+ARMDZ,Mendoza,Mendoza,AR
+ARMOR,Moreno,Buenos Aires,AR
+ARNQN,Neuquén,Neuquén,AR
+AROYO,Tres Arroyos,Buenos Aires,AR
+ARPRA,Paraná,Entre Rios,AR
+ARPSS,Posadas,Misiones,AR
+ARQPQ,Pinamar,Buenos Aires,AR
+ARRCU,Río Cuarto,Cordoba,AR
+ARREL,Trelew,Chubut,AR
+ARRES,Resistencia,Chaco,AR
+ARRGL,Río Gallegos,Santa Cruz,AR
+ARROS,Rosario,Santa Fe,AR
+ARRSA,Santa Rosa,La Pampa,AR
+ARSDE,Santiago del Estero,Santiago del Estero,AR
+ARSFN,Santa Fe,Santa Fe,AR
+ARSFV,San Fernando del Valle de Catamarca,Catamarca,AR
+ARSLA,Salta,Salta,AR
+ARSMC,San Miguel de Tucumán,Tucuman,AR
+ARSMG,San Miguel,Buenos Aires,AR
+ARSNP,San Pedro,Buenos Aires,AR
+ARSSJ,San Salvador de Jujuy,Jujuy,AR
+ARSST,Santa Teresita,Buenos Aires,AR
+ARTDL,Tandil,Buenos Aires,AR
+ARTGR,Tigre,Buenos Aires,AR
+ARUAQ,San Juan,San Juan,AR
+ARVLO,Vicente López,Buenos Aires,AR
+ARVMR,Villa María,Cordoba,AR
+ARVNT,Venado Tuerto,Santa Fe,AR
+ARXPD,San Pedro de Jujuy,Jujuy,AR
+AT-8,Vorarlberg,,AT
+ATDOR,Dornbirn,Vorarlberg,AT
+ATEIT,Eisenstadt,Burgenland,AT
+ATGRZ,Graz,Steiermark,AT
+ATINN,Innsbruck,Tirol,AT
+ATKLU,Klagenfurt,Kärnten,AT
+ATLNZ,Linz,Oberosterreich,AT
+ATSTP,Sankt Pölten,Niederosterreich,AT
+ATSZG,Salzburg,Salzburg,AT
+AU-ACT,Australian Capital Territory,,AU
+AU-NSW,New South Wales,,AU
+AU-NT,Northern Territory,,AU
+AU-QLD,Queensland,,AU
+AU-SA,South Australia,,AU
+AU-TAS,Tasmania,,AU
+AU-VIC,Victoria,,AU
+AU-WA,Western Australia,,AU
+AUSYD,Sydney,New South Wales,AU
+BE-VAN,Antwerpen,,BE
+BO-L,La Paz,,BO
+BOALT,El Alto,La Paz,BO
+BOCBB,Cochabamba,Cochabamba,BO
+BOCPB,Copacabana,La Paz,BO
+BOLPB,La Paz,La Paz,BO
+BOORU,Oruro,Oruro,BO
+BOSCS,Santa Cruz de la Sierra,Santa Cruz,BO
+BOVIA,Viacha,La Paz,BO
+BR-AL,Alagoas,,BR
+BR-AM,Amazonas,,BR
+BR-BA,Bahia,,BR
+BR-CE,Ceara,,BR
+BR-ES,Espirito Santo,,BR
+BR-MG,Minas Gerais,,BR
+BR-MT,Mato Grosso,,BR
+BR-PA,Para,,BR
+BR-PB,Paraiba,,BR
+BR-PR,Parana,,BR
+BR-RJ,Rio de Janeiro,,BR
+BR-RN,Rio Grande do Norte,,BR
+BR-RO,Rondonia,,BR
+BR-RR,Roraima,,BR
+BR-RS,Rio Grande do Sul,,BR
+BR-SC,Santa Catarina,,BR
+BR-SP,Sao Paulo,,BR
+BRAGS,Alagoinhas,Bahia,BR
+BRART,Aracati,Ceara,BR
+BRARU,Araçatuba,Sao Paulo,BR
+BRARW,Araruna,Paraiba,BR
+BRBAC,Balneário Camboriú,Santa Catarina,BR
+BRBSB,Brasília,Distrito Federal,BR
+BRCAS,Castanhal,Para,BR
+BRCBA,Cuiabá,Mato Grosso,BR
+BRCCM,Criciúma,Santa Catarina,BR
+BRCDI,Cachoeiro de Itapemirim,Espirito Santo,BR
+BRCFO,Cabo Frio,Rio de Janeiro,BR
+BRCGE,Contagem,Minas Gerais,BR
+BRCLV,Caldas Novas,Goias,BR
+BRCMC,Camocim,Ceara,BR
+BRCTN,Colatina,Espirito Santo,BR
+BRCWB,Curitiba,Parana,BR
+BRCXS,Caxias,Maranhao,BR
+BRDCO,Descalvado,Sao Paulo,BR
+BRDTA,Diamantina,Minas Gerais,BR
+BRFLN,Florianópolis,Santa Catarina,BR
+BRFOR,Fortaleza,Ceara,BR
+BRFRA,Fronteira,Minas Gerais,BR
+BRGUS,Guarulhos,Sao Paulo,BR
+BRIIG,Itapetininga,Sao Paulo,BR
+BRIMP,Imperatriz,Maranhao,BR
+BRIPN,Ipatinga,Minas Gerais,BR
+BRJOI,Joinville,Santa Catarina,BR
+BRJPA,João Pessoa,Paraiba,BR
+BRJUN,Jundiaí,Sao Paulo,BR
+BRMCZ,Maceió,Alagoas,BR
+BRMRC,Maricá,Rio de Janeiro,BR
+BRMUU,Mutum,Minas Gerais,BR
+BRNAT,Natal,Rio Grande do Norte,BR
+BRNFU,Nova Friburgo,Rio de Janeiro,BR
+BROSA,Osasco,Sao Paulo,BR
+BROSO,Osório,Rio Grande do Sul,BR
+BRPFO,Passo Fundo,Rio Grande do Sul,BR
+BRPLO,Palmitos,Santa Catarina,BR
+BRPMI,Patos de Minas,Minas Gerais,BR
+BRPOA,Porto Alegre,Rio Grande do Sul,BR
+BRPOO,Poços de Caldas,Minas Gerais,BR
+BRPRX,Paranã,Tocantins,BR
+BRRIO,Rio de Janeiro,Rio de Janeiro,BR
+BRROO,Rondonópolis,Mato Grosso,BR
+BRSAO,Sao Paulo,Sao Paulo,BR
+BRSIN,Sinop,Mato Grosso,BR
+BRSJE,São José,Santa Catarina,BR
+BRSLZ,São Luís,Maranhao,BR
+BRSMS,São Mateus,Espirito Santo,BR
+BRSRB,Surubim,Pernambuco,BR
+BRSSP,São Sebastião do Paraíso,Minas Gerais,BR
+BRSSZ,Santos,Sao Paulo,BR
+BRSZO,Sertãozinho,Sao Paulo,BR
+BRTSE,Tangará da Serra,Mato Grosso,BR
+BRUDI,Uberlândia,Minas Gerais,BR
+BRVIS,Viçosa,Minas Gerais,BR
+CA-AB,Alberta,,CA
+CA-BC,British Columbia,,CA
+CA-NB,New Brunswick,,CA
+CA-ON,Ontario,,CA
+CA-PE,Prince Edward Island,,CA
+CA-QC,Quebec,,CA
+CA-SK,Saskatchewan,,CA
+CABAR,Barrie,Ontario,CA
+CABCT,Bancroft,Ontario,CA
+CABOE,Bonnyville,Alberta,CA
+CABWI,Bow Island,Alberta,CA
+CACAG,Canning,Nova Scotia,CA
+CACAL,Calgary,Alberta,CA
+CACHA,Charlottetown,Prince Edward Island,CA
+CACHI,Chicoutimi,Quebec,CA
+CACLT,Carleton-sur-Mer,Quebec,CA
+CACOU,Courtenay,British Columbia,CA
+CADRM,Drumheller,Alberta,CA
+CAEDM,Edmonton,Alberta,CA
+CAFIB,Fisher Branch,Manitoba,CA
+CAFLV,Florenceville,New Brunswick,CA
+CAFQP,Fort Qu'Appelle,Saskatchewan,CA
+CAFRE,Fredericton,New Brunswick,CA
+CAGAT,Gatineau,Quebec,CA
+CAHAL,Halifax,Nova Scotia,CA
+CAHAM,Hamilton,Ontario,CA
+CAHOS,100 Mile House,British Columbia,CA
+CAHOU,Houston,British Columbia,CA
+CAHUL,Hull,Quebec,CA
+CAIQL,Iqaluit,Nunavut,CA
+CAKIN,Kingston,Ontario,CA
+CAKML,Kamloops,British Columbia,CA
+CAKTC,Kitchener,Ontario,CA
+CAKWL,Kelowna,British Columbia,CA
+CALMN,Leamington,Ontario,CA
+CALNG,Langley,British Columbia,CA
+CALOD,London,Ontario,CA
+CALTB,Lethbridge,Alberta,CA
+CAMFO,Melfort,Saskatchewan,CA
+CAMNT,Moncton,New Brunswick,CA
+CAMTR,Montréal,Quebec,CA
+CANCT,Newcastle,New Brunswick,CA
+CANEE,Neepawa,Manitoba,CA
+CANOR,North Bay,Ontario,CA
+CAORI,Orillia,Ontario,CA
+CAOSG,Oil Springs,Ontario,CA
+CAOTT,Ottawa,Ontario,CA
+CAOVR,Oliver,British Columbia,CA
+CAPBH,Peterborough,Ontario,CA
+CAPEM,Pembroke,Ontario,CA
+CAPLP,Portage la Prairie,Manitoba,CA
+CAPRA,Prince Albert,Saskatchewan,CA
+CAPRE,Prescott,Ontario,CA
+CAPRG,Prince George,British Columbia,CA
+CAPRS,Parry Sound,Ontario,CA
+CAQUE,Québec,Quebec,CA
+CARDL,Rivière-du-Loup,Quebec,CA
+CAREG,Regina,Saskatchewan,CA
+CARIM,Rimouski,Quebec,CA
+CASAG,Saguenay,Quebec,CA
+CASAK,Saskatoon,Saskatchewan,CA
+CASBR,Sherbrooke,Quebec,CA
+CASCB,Scarborough,Ontario,CA
+CASEI,Sept-Îles,Quebec,CA
+CASJB,Saint John,New Brunswick,CA
+CASJF,St. John's,Newfoundland and Labrador,CA
+CASUD,Sudbury,Ontario,CA
+CASUY,Surrey,British Columbia,CA
+CASYD,Sydney,Nova Scotia,CA
+CATCG,Témiscaming,Quebec,CA
+CATHU,Thunder Bay,Ontario,CA
+CATOR,Toronto,Ontario,CA
+CATRL,Trail,British Columbia,CA
+CATRR,Trois-Rivières,Quebec,CA
+CAVAN,Vancouver,British Columbia,CA
+CAVIC,Victoria,British Columbia,CA
+CAVIJ,Ville-Marie,Quebec,CA
+CAWDS,Woodstock,New Brunswick,CA
+CAWHE,Wheatley,Ontario,CA
+CAWND,Windsor,Ontario,CA
+CAWNP,Winnipeg,Manitoba,CA
+CAWYN,Wynyard,Saskatchewan,CA
+CAYBR,Brandon,Manitoba,CA
+CAYDN,Dauphin,Manitoba,CA
+CAYDQ,Dawson Creek,British Columbia,CA
+CAYFO,Flin Flon,Manitoba,CA
+CAYLL,Lloydminster,Alberta,CA
+CAYLS,Lebel-sur-Quévillon,Quebec,CA
+CAYMJ,Moose Jaw,Saskatchewan,CA
+CAYPZ,Burns Lake,British Columbia,CA
+CAYQD,The Pas,Manitoba,CA
+CAYQF,Red Deer,Alberta,CA
+CAYQU,Grande Prairie,Alberta,CA
+CAYQV,Yorkton,Saskatchewan,CA
+CAYRJ,Roberval,Quebec,CA
+CAYTH,Thompson,Manitoba,CA
+CAYTS,Timmins,Ontario,CA
+CAYUY,Rouyn-Noranda,Quebec,CA
+CAYVO,Val-d'Or,Quebec,CA
+CAYXH,Medicine Hat,Alberta,CA
+CAYXT,Terrace,British Columbia,CA
+CAYYN,Swift Current,Saskatchewan,CA
+CAYZF,Yellowknife,Northwest Territories,CA
+CGBZV,Brazzaville,Brazzaville,CG
+CL-AR,La Araucania,,CL
+CL-BI,Biobio,,CL
+CL-LI,Libertador General Bernardo O'Higgins,,CL
+CL-LR,Los Rios,,CL
+CL-MA,Magallanes,,CL
+CL-NB,Nuble,,CL
+CL-RM,Region Metropolitana de Santiago,,CL
+CL-VS,Valparaiso,,CL
+CLARI,Arica,Arica y Parinacota,CL
+CLCCP,Concepción,Biobio,CL
+CLCLD,Caldera,Atacama,CL
+CLCUR,Curicó,Maule,CL
+CLHQI,Hualqui,Biobio,CL
+CLLSQ,Los Ángeles,Biobio,CL
+CLMOL,Molina,Maule,CL
+CLPLM,Pichilemu,Libertador General Bernardo O'Higgins,CL
+CLPLN,Peñalolén,Region Metropolitana de Santiago,CL
+CLPTE,Quellón,Los Lagos,CL
+CLQRC,Rancagua,Libertador General Bernardo O'Higgins,CL
+CLQTA,Quillota,Valparaiso,CL
+CLSAL,Salamanca,Coquimbo,CL
+CLSCL,Santiago,Region Metropolitana de Santiago,CL
+CLSPP,San Pedro de la Paz,Biobio,CL
+CLYUM,Yumbel,Biobio,CL
+CLZCO,Temuco,La Araucania,CL
+CO-ANT,Antioquia,,CO
+CO-CAU,Cauca,,CO
+CO-CHO,Choco,,CO
+CO-CUN,Cundinamarca,,CO
+CO-HUI,Huila,,CO
+CO-NAR,Narino,,CO
+CO-NSA,Norte de Santander,,CO
+CO-PUT,Putumayo,,CO
+CO-QUI,Quindio,,CO
+CO-VAC,Valle del Cauca,,CO
+COAXM,Armenia,Antioquia,CO
+COBAQ,Barranquilla,Atlantico,CO
+COBOG,Bogotá,Cundinamarca,CO
+COCLO,Cali,Valle del Cauca,CO
+COCUC,Cúcuta,Norte de Santander,CO
+COIBE,Ibagué,Tolima,CO
+COMDE,Medellín,Antioquia,CO
+COMZL,Manizales,Caldas,CO
+CONVA,Neiva,Huila,CO
+COPEI,Pereira,Risaralda,CO
+COPSO,Pasto,Narino,CO
+CORRO,Rionegro,Antioquia,CO
+COSAC,San Andrés,San Andres,CO
+COSIJ,Sincelejo,Sucre,CO
+COSJC,San Jacinto,Bolivar,CO
+COSMR,Santa Marta,Magdalena,CO
+COULQ,Tuluá,Valle del Cauca,CO
+COVUP,Valledupar,Cesar,CO
+CR-C,Cartago,,CR
+CR-SJ,San Jose,,CR
+CRMTZ,San Marcos de Tarrazú,San Jose,CR
+CRTOO,San Vito,Puntarenas,CR
+DE-BB,Brandenburg,,DE
+DE-BE,Berlin,,DE
+DE-BY,Bayern,,DE
+DE-HH,Hamburg,,DE
+DE-MV,Mecklenburg-Vorpommern,,DE
+DE-NI,Niedersachsen,,DE
+DE-SH,Schleswig-Holstein,,DE
+DE-SN,Sachsen,,DE
+DE-ST,Sachsen-Anhalt,,DE
+DE-TH,Thüringen,,DE
+DEAAH,Aachen,Nordrhein-Westfalen,DE
+DEBFE,Bielefeld,Nordrhein-Westfalen,DE
+DEBON,Bonn,Nordrhein-Westfalen,DE
+DECGN,Köln,Nordrhein-Westfalen,DE
+DEDTM,Dortmund,Nordrhein-Westfalen,DE
+DEDUI,Duisburg,Nordrhein-Westfalen,DE
+DEDUS,Düsseldorf,Nordrhein-Westfalen,DE
+DEESS,Essen,Nordrhein-Westfalen,DE
+DEMUN,Munster,Niedersachsen,DE
+DESGE,Siegen,Nordrhein-Westfalen,DE
+DEWUP,Wuppertal,Nordrhein-Westfalen,DE
+DO-01,Distrito Nacional,,DO
+DO-08,El Seibo,,DO
+DO-11,La Altagracia,,DO
+DO-13,La Vega,,DO
+DO-22,San Juan,,DO
+DO-26,Santiago Rodríguez,,DO
+DO-27,Valverde,,DO
+DO-28,Monseñor Nouel,,DO
+DOBNO,Bonao,Monseñor Nouel,DO
+DOHIG,Higuey,La Altagracia,DO
+DOLVC,Constanza,La Vega,DO
+DOPOP,Puerto Plata,Puerto Plata,DO
+DOSTI,Santiago de los Caballeros,Santiago,DO
+EC-D,Orellana,,EC
+EC-G,Guayas,,EC
+EC-L,Loja,,EC
+EC-M,Manabi,,EC
+EC-P,Pichincha,,EC
+EC-T,Tungurahua,,EC
+ECATF,Ambato,Tungurahua,EC
+ECCUE,Cuenca,Azuay,EC
+ECDUN,Durán,Guayas,EC
+ECEQC,Chone,Manabi,EC
+ECESM,Esmeraldas,Esmeraldas,EC
+ECGYE,Guayaquil,Guayas,EC
+ECIBA,Ibarra,Imbabura,EC
+ECLAM,La Maná,Cotopaxi,EC
+ECLAT,Latacunga,Cotopaxi,EC
+ECLOH,Loja,Loja,EC
+ECLTR,La Troncal,Canar,EC
+ECMCH,Machala,El Oro,EC
+ECPVO,Portoviejo,Manabi,EC
+ECQVD,Quevedo,Los Rios,EC
+ECRBA,Riobamba,Chimborazo,EC
+ECSAI,Sangolquí,Pichincha,EC
+ECSDO,Santo Domingo,Santo Domingo de los Tsachilas,EC
+ECTEN,Tena,Napo,EC
+ECTUA,Tulcán,Carchi,EC
+ECUIO,Quito,Pichincha,EC
+ES-A,Alicante,,ES
+ES-AL,Almería,,ES
+ES-AN,Andalucía,,ES
+ES-AR,Aragón,,ES
+ES-AS,Asturias,,ES
+ES-B,Barcelona,,ES
+ES-BI,Bizkaia,,ES
+ES-CB,Cantabria,,ES
+ES-CE,Ceuta,,ES
+ES-CL,Castilla y León,,ES
+ES-CM,Castilla-La Mancha,,ES
+ES-CN,Canarias,,ES
+ES-CR,Ciudad Real,,ES
+ES-CS,Castellón,,ES
+ES-CT,Catalunya,,ES
+ES-EX,Extremadura,,ES
+ES-GA,Galicia,,ES
+ES-GC,Las Palmas,,ES
+ES-GR,Granada,,ES
+ES-GU,Guadalajara,,ES
+ES-H,Huelva,,ES
+ES-IB,Illes Balears,,ES
+ES-J,Jaén,,ES
+ES-LO,La Rioja,,ES
+ES-MC,Murcia,,ES
+ES-MD,Madrid,,ES
+ES-NC,Navarra,,ES
+ES-OR,Ourense,,ES
+ES-PV,País Vasco,,ES
+ES-SS,Gipuzkoa,,ES
+ES-T,Tarragona,,ES
+ES-TF,Santa Cruz de Tenerife,,ES
+ES-VC,Valenciana,,ES
+ESADD,Aranda de Duero,Burgos,ES
+ESAGP,Málaga,Málaga,ES
+ESAHI,Alhaurín de la Torre,Málaga,ES
+ESAJR,Andújar,Jaén,ES
+ESALG,Algeciras,Cádiz,ES
+ESARF,Arafo,Santa Cruz de Tenerife,ES
+ESAVI,Ávila,Ávila,ES
+ESAZJ,Alzira,Valencia,ES
+ESBAI,Bailén,Jaén,ES
+ESBIO,Bilbao,Bizkaia,ES
+ESBOI,Bocairente,Valencia,ES
+ESBRB,Barbastro,Huesca,ES
+ESBVN,Buenavista del Norte,Santa Cruz de Tenerife,ES
+ESCBI,Cabrils,Barcelona,ES
+ESCDD,Cardedeu,Barcelona,ES
+ESCEI,Candelaria,Santa Cruz de Tenerife,ES
+ESCEU,Ceuta,Ceuta,ES
+ESCIR,Ciudad Real,Ciudad Real,ES
+ESDMJ,La Matanza de Acentejo,Santa Cruz de Tenerife,ES
+ESDRE,El Vendrell,Tarragona,ES
+ESEAS,San Sebastián,Gipuzkoa,ES
+ESECE,Elche,Valencia,ES
+ESECJ,Écija,Sevilla,ES
+ESFGL,Fuengirola,Málaga,ES
+ESFRO,Ferrol,A Coruña,ES
+ESGCH,La Guancha,Santa Cruz de Tenerife,ES
+ESGRC,Garachico,Santa Cruz de Tenerife,ES
+ESGRX,Granada,Granada,ES
+ESHEL,Hellín,Albacete,ES
+ESHUV,Huelva,Huelva,ES
+ESIDL,Icod de los Vinos,Santa Cruz de Tenerife,ES
+ESJAE,Jaén,Jaén,ES
+ESL99,La Victoria de Acentejo,Santa Cruz de Tenerife,ES
+ESLEJ,Lebrija,Sevilla,ES
+ESLGR,Logroño,La Rioja,ES
+ESLLE,Lleida,Lleida,ES
+ESLPG,Las Palmas,Santa Cruz de Tenerife,ES
+ESLSI,Los Silos,Las Palmas,ES
+ESLSL,La Seu d'Urgell,Lleida,ES
+ESMJV,Murcia,Murcia,ES
+ESMQE,Marbella,Málaga,ES
+ESMQF,Manilva,Málaga,ES
+ESMTO,Mataró,Barcelona,ES
+ESODB,Córdoba,Córdoba,ES
+ESOOE,Olot,Girona,ES
+ESPAC,Palencia,Palencia,ES
+ESPFL,Palafrugell,Girona,ES
+ESPNA,Pamplona,Navarra,ES
+ESRUS,Reus,Tarragona,ES
+ESRUZ,Puerto de la Cruz,Santa Cruz de Tenerife,ES
+ESSBA,Sanlúcar de Barrameda,Cádiz,ES
+ESSBP,Sabadell,Barcelona,ES
+ESSC4,Tegueste,Santa Cruz de Tenerife,ES
+ESSCT,Santa Cruz de Tenerife,Santa Cruz de Tenerife,ES
+ESSCX,San Cristóbal de La Laguna,Santa Cruz de Tenerife,ES
+ESSDR,Santander,Cantabria,ES
+ESSLM,Salamanca,Castilla y León,ES
+ESSUR,Santa Úrsula,Santa Cruz de Tenerife,ES
+ESTOA,Tolosa,Gipuzkoa,ES
+ESTOL,Toledo,Toledo,ES
+ESTRF,Tarifa,Cádiz,ES
+ESUBD,Úbeda,Jaén,ES
+ESVGO,Vigo,Pontevedra,ES
+ESVIC,Vic,Barcelona,ES
+ESVLL,Valladolid,Valladolid,ES
+ESYEC,Yecla,Murcia,ES
+ESZAF,Zafra,Badajoz,ES
+ESZAU,Zarautz,Gipuzkoa,ES
+ESZFP,Güimar,Santa Cruz de Tenerife,ES
+ESZHL,La Orotava,Santa Cruz de Tenerife,ES
+ESZIH,Mogán,Las Palmas,ES
+ESZIU,Ordizia,Gipuzkoa,ES
+ESZMG,Tacoronte,Santa Cruz de Tenerife,ES
+ESZMR,Zamora,Zamora,ES
+FI-12,Pohjanmaa,,FI
+FIKYY,Kyyjärvi,Keski-Suomi,FI
+FIVOR,Vörå,Pohjanmaa,FI
+FR-6AE,Alsace,,FR
+GB-ENG,England,,UK
+GB-KHL,Kingston upon Hull,,UK
+GB-LDS,Leeds,,UK
+GB-NIR,Northern Ireland,,UK
+GB-SCT,Scotland,,UK
+GB-WLS,Wales,,UK
+GBABD,Aberdeen,Aberdeen City,UK
+GBAYR,Ayr,South Ayrshire,UK
+GBBEL,Belfast,Belfast City,UK
+GBBGK,Basingstoke,Hampshire,UK
+GBBHM,Birmingham,Birmingham,UK
+GBBRS,Bristol,Bristol,UK
+GBBSH,Brighton,East Sussex,UK
+GBCAX,Carlisle,Cumbria,UK
+GBCDF,Cardiff,Cardiff,UK
+GBCMG,Cambridge,Cambridgeshire,UK
+GBDUN,Dundee,Dundee City,UK
+GBEDI,Edinburgh,Edinburgh,UK
+GBGDD,Guildford,Surrey,UK
+GBGLW,Glasgow,Glasgow City,UK
+GBGSY,Grimsby,North East Lincolnshire,UK
+GBLIV,Liverpool,Liverpool,UK
+GBMDT,Maidstone,Kent,UK
+GBMNC,Manchester,Manchester,UK
+GBNRW,Norwich,Norfolk,UK
+GBOXF,Oxford,Oxfordshire,UK
+GBPME,Portsmouth,Hampshire,UK
+GBPRE,Preston,Lancashire,UK
+GBRDN,Reading,Reading,UK
+GBSCA,Scarborough,North Yorkshire,UK
+GBSHE,Sheffield,Sheffield,UK
+GBSOU,Southampton,Hampshire,UK
+GBSWA,Swansea,Swansea,UK
+GBYRK,York,North Yorkshire,UK
+GE-AB,Abkhazia,,GE
+GR-B,Kentriki Makedonia,,GR
+GR-D,Ipeiros,,GR
+GR-E,Thessalia,,GR
+GR-F,Ionia Nisia,,GR
+GR-G,Dytiki Ellada,,GR
+GR-H,Sterea Ellada,,GR
+GR-I,Attiki,,GR
+GR-L,Notio Aigaio,,GR
+GRART,Árta,Ipeiros,GR
+GRATH,Athens,Attiki,GR
+GRGAK,Giannitsá,Kentriki Makedonia,GR
+GRGVA,Grevená,Dytiki Makedonia,GR
+GRIOA,Ioánnina,Ipeiros,GR
+GRJTR,Thíra,Notio Aigaio,GR
+GRKKZ,Kilkís,Kentriki Makedonia,GR
+GRKSO,Kastoria,Dytiki Makedonia,GR
+GRKZI,Kozáni,Dytiki Makedonia,GR
+GRLAM,Lamía,Sterea Ellada,GR
+GRLRA,Lárisa,Thessalia,GR
+GRSKG,Thessaloníki,Kentriki Makedonia,GR
+GT-03,Sacatepequez,,GT
+GT-05,Escuintla,,GT
+GT-07,Solola,,GT
+GT-08,Totonicapan,,GT
+GT-09,Quetzaltenango,,GT
+GT-10,Suchitepequez,,GT
+GT-11,Retalhuleu,,GT
+GT-12,San Marcos,,GT
+GT-13,Huehuetenango,,GT
+GT-14,Quiche,,GT
+GTBAB,Barberena,Santa Rosa,GT
+GTCIQ,Chiquimula,Chiquimula,GT
+GTPBR,Puerto Barrios,Izabal,GT
+GTSOL,Sololá,Solola,GT
+ID-AC,Aceh,,ID
+ID-BA,Bali,,ID
+ID-BB,Kepulauan Bangka Belitung,,ID
+ID-BE,Bengkulu,,ID
+ID-GO,Gorontalo,,ID
+ID-JA,Jambi,,ID
+ID-JB,Jawa Barat,,ID
+ID-JI,Jawa Timur,,ID
+ID-JK,Jakarta Raya,,ID
+ID-JT,Jawa Tengah,,ID
+ID-KB,Kalimantan Barat,,ID
+ID-KI,Kalimantan Timur,,ID
+ID-KS,Kalimantan Selatan,,ID
+ID-KT,Kalimantan Tengah,,ID
+ID-KU,Kalimantan Utara,,ID
+ID-LA,Lampung,,ID
+ID-ML,Maluku,,ID
+ID-MU,Maluku Utara,,ID
+ID-NB,Nusa Tenggara Barat,,ID
+ID-NT,Nusa Tenggara Timur,,ID
+ID-PB,Papua Barat,,ID
+ID-PP,Papua,,ID
+ID-RI,Riau,,ID
+ID-SA,Sulawesi Utara,,ID
+ID-SB,Sumatera Barat,,ID
+ID-SG,Sulawesi Tenggara,,ID
+ID-SN,Sulawesi Selatan,,ID
+ID-SR,Sulawesi Barat,,ID
+ID-SS,Sumatera Selatan,,ID
+ID-ST,Sulawesi Tengah,,ID
+ID-SU,Sumatera Utara,,ID
+ID-YO,Yogyakarta,,ID
+ID5SS,Pamekasan,Jawa Timur,ID
+ID5SU,Sumedang,Jawa Barat,ID
+ID5TU,Batu,Jawa Timur,ID
+IDABU,Atambua,Nusa Tenggara Timur,ID
+IDBDJ,Banjarmasin,Kalimantan Selatan,ID
+IDBPN,Balikpapan,Kalimantan Timur,ID
+IDBTJ,Banda Aceh,Aceh,ID
+IDJKT,Jakarta,Jakarta Raya,ID
+IDJOG,Yogyakarta,Yogyakarta,ID
+IDKDR,Kediri,Jawa Timur,ID
+IDLOM,Lombok,Nusa Tenggara Barat,ID
+IDMAK,Makassar,Sulawesi Selatan,ID
+IDMDC,Manado,Sulawesi Utara,ID
+IDMDI,Madiun,Jawa Timur,ID
+IDMLG,Malang,Jawa Timur,ID
+IDPDG,Padang,Sumatera Barat,ID
+IDPKY,Palangkaraya,Kalimantan Tengah,ID
+IDPMT,Pematangsiantar,Sumatera Utara,ID
+IDPWL,Purwokerto,Jawa Tengah,ID
+IDSER,Serang,Bengkulu,ID
+IDSKT,Surakarta,Jawa Tengah,ID
+IDSRG,Semarang,Jawa Tengah,ID
+IDSUB,Surabaya,Jawa Timur,ID
+IDTKG,Bandar Lampung,Lampung,ID
+IDTLU,Tulungagung,Jawa Timur,ID
+IDTRG,Tangerang,Bengkulu,ID
+IDTSY,Tasikmalaya,Jawa Barat,ID
+IN-AP,Andhra Pradesh,,IN
+IN-DL,Delhi,,IN
+IN-KA,Karnataka,,IN
+IN-KL,Kerala,,IN
+IN-MH,Maharashtra,,IN
+IN-PY,Puducherry,,IN
+IN-TN,Tamil Nadu,,IN
+INAGU,Alangulam,Tamil Nadu,IN
+INCCJ,Kozhikode,Kerala,IN
+INCJB,Coimbatore,Tamil Nadu,IN
+INDEL,Delhi,Delhi,IN
+INDIL,Dindigul,Tamil Nadu,IN
+INDPI,Dharmapuri,Tamil Nadu,IN
+INIDU,Idukki,Kerala,IN
+INKAR,Karur,Tamil Nadu,IN
+INKCP,Kanchipuram,Tamil Nadu,IN
+INKNN,Kannur,Kerala,IN
+INKUK,Kollam,Kerala,IN
+INNGC,Nagercoil,Tamil Nadu,IN
+INPAL,Palghat,Kerala,IN
+INTJV,Thanjavur,Tamil Nadu,IN
+INTKS,Tenkasi,Tamil Nadu,IN
+INTRI,Tiruchirappalli,Tamil Nadu,IN
+INVGH,Virudhunagar,Tamil Nadu,IN
+IR-23,Tehran,,IR
+IT-21,Piemonte,,IT
+IT-23,Valle d'Aosta,,IT
+IT-25,Lombardia,,IT
+IT-32,Trentino-Alto Adige,,IT
+IT-36,Friuli Venezia Giulia,,IT
+IT-42,Liguria,,IT
+IT-45,Emilia-Romagna,,IT
+IT-52,Toscana,,IT
+IT-55,Umbria,,IT
+IT-57,Marche,,IT
+IT-62,Lazio,,IT
+IT-65,Abruzzo,,IT
+IT-67,Molise,,IT
+IT-72,Campania,,IT
+IT-75,Puglia,,IT
+IT-77,Basilicata,,IT
+IT-78,Calabria,,IT
+IT-82,Sicilia,,IT
+IT-88,Sardegna,,IT
+ITBZO,Bolzano,Bolzano,IT
+JP-04,Miyagi,,JP
+JP-08,Ibaraki,,JP
+JP-09,Tochigi,,JP
+JP-10,Gunma,,JP
+JP-11,Saitama,,JP
+JP-12,Chiba,,JP
+JP-14,Kanagawa,,JP
+JP-25,Shiga,,JP
+JPAOJ,Aomori,Aomori,JP
+JPAXT,Akita,Akita,JP
+JPFKF,Fukushima,Fukushima,JP
+JPFKJ,Fukui,Fukui,JP
+JPFUK,Fukuoka,Fukuoka,JP
+JPGAJ,Yamagata,Yamagata,JP
+JPGIF,Gifu,Gifu,JP
+JPHIJ,Hiroshima,Hiroshima,JP
+JPHSG,Saga,Saga,JP
+JPKCZ,Kōchi,Kochi,JP
+JPKIJ,Niigata,Niigata,JP
+JPKKJ,Kitakyushu,Fukuoka,JP
+JPKMI,Miyazaki,Miyazaki,JP
+JPKMJ,Kumamoto,Kumamoto,JP
+JPKNZ,Kanazawa,Ishikawa,JP
+JPKOJ,Kagoshima,Kagoshima,JP
+JPKUF,Kōfu,Yamanashi,JP
+JPMAE,Maebashi,Gunma,JP
+JPMI3,Mito,Ibaraki,JP
+JPMRW,Morioka,Iwate,JP
+JPMTE,Matsue,Shimane,JP
+JPMYJ,Matsuyama,Ehime,JP
+JPNGO,Nagoya,Aichi,JP
+JPNGS,Nagasaki,Nagasaki,JP
+JPNNG,Nagano,Nagano,JP
+JPOIT,Oita,Oita,JP
+JPOKA,Okinawa,Okinawa,JP
+JPOKJ,Okayama,Okayama,JP
+JPOSA,Osaka,Osaka,JP
+JPQNZ,Nara,Nara,JP
+JPSHO,Shizuoka,Shizuoka,JP
+JPSPK,Sapporo,Hokkaido,JP
+JPTAK,Takamatsu,Kagawa,JP
+JPTKS,Tokushima,Tokushima,JP
+JPTOY,Toyama,Toyama,JP
+JPTSU,Tsu,Mie,JP
+JPTTJ,Tottori,Tottori,JP
+JPTYO,Tokyo,Tokyo,JP
+JPUKB,Kobe,Hyogo,JP
+JPUKY,Kyoto,Kyoto,JP
+JPUTO,Utsunomiya,Tochigi,JP
+JPWAK,Wakayama,Wakayama,JP
+JPYMG,Yamaguchi,Yamaguchi,JP
+KR-11,Seoul-teukbyeolsi,,KR
+KR-26,Busan-gwangyeoksi,,KR
+KR-27,Daegu-gwangyeoksi,,KR
+KR-29,Gwangju-gwangyeoksi,,KR
+KR-30,Daejeon-gwangyeoksi,,KR
+KR-31,Ulsan-gwangyeoksi,,KR
+KR-41,Gyeonggi-do,,KR
+KR-42,Gangwon-do,,KR
+KR-43,Chungcheongbuk-do,,KR
+KR-45,Jeollabuk-do,,KR
+KR-46,Jeollanam-do,,KR
+KR-47,Gyeongsangbuk-do,,KR
+KR-48,Gyeongsangnam-do,,KR
+KR-49,Jeju-teukbyeoljachido,,KR
+KRADG,Andong,Gyeongsangbuk-do,KR
+KRBCN,Bucheon,Gyeonggi-do,KR
+KRCHA,Jeju,Jeju-teukbyeoljachido,KR
+KRCHC,Chuncheon,Gangwon-do,KR
+KRCOJ,Cheongju,Chungcheongbuk-do,KR
+KRJNJ,Jeonju,Jeollabuk-do,KR
+KRKPO,Pohang,Gyeongsangbuk-do,KR
+KRMOK,Mokpo,Jeollanam-do,KR
+KRPUS,Busan,Busan-gwangyeoksi,KR
+KRTAE,Daegu,Daegu-gwangyeoksi,KR
+KRTJN,Daejeon,Daejeon-gwangyeoksi,KR
+KRUSN,Ulsan,Ulsan-gwangyeoksi,KR
+KRWJU,Wŏnju,Gangwon-do,KR
+KRYOS,Yeosu,Jeollanam-do,KR
+ME-05,Budva,,ME
+ME-08,Herceg-Novi,,ME
+ME-16,Podgorica,,ME
+ME-17,Rozaje,,ME
+MEULC,Ulcinj,Ulcinj,ME
+MR-13,West Nouakchott,,MR
+MX-AGU,Aguascalientes,,MX
+MX-CHH,Chihuahua,,MX
+MX-CHP,Chiapas,,MX
+MX-CMX,Ciudad de Mexico,,MX
+MX-COA,Coahuila de Zaragoza,,MX
+MX-DUR,Durango,,MX
+MX-GRO,Guerrero,,MX
+MX-GUA,Guanajuato,,MX
+MX-MOR,Morelos,,MX
+MX-NLE,Nuevo Leon,,MX
+MX-OAX,Oaxaca,,MX
+MX-PUE,Puebla,,MX
+MX-QUE,Queretaro,,MX
+MX-SIN,Sinaloa,,MX
+MX-SLP,San Luis Potosi,,MX
+MX-SON,Sonora,,MX
+MX-TAM,Tamaulipas,,MX
+MX-VER,Veracruz de Ignacio de la Llave,,MX
+MX-YUC,Yucatan,,MX
+MX-ZAC,Zacatecas,,MX
+MXCJS,Ciudad Juárez,Chihuahua,MX
+MXCUN,Cancún,Quintana Roo,MX
+MXCUU,Chihuahua,Chihuahua,MX
+MXCVC,Cuernavaca,Morelos,MX
+MXCVM,Ciudad Victoria,Tamaulipas,MX
+MXGDL,Guadalajara,Jalisco,MX
+MXMID,Mérida,Yucatan,MX
+MXMTY,Monterrey,Nuevo Leon,MX
+MXMXL,Mexicali,Baja California,MX
+MXPBC,Puebla,Puebla,MX
+MXSBN,Sabinas,Coahuila de Zaragoza,MX
+MXSQE,Santiago de Querétaro,Queretaro,MX
+MXTIJ,Tijuana,Baja California,MX
+PE-ANC,Ancash,,PE
+PE-APU,Apurimac,,PE
+PE-ARE,Arequipa,,PE
+PE-AYA,Ayacucho,,PE
+PE-CAL,El Callao,,PE
+PE-ICA,Ica,,PE
+PE-JUN,Junin,,PE
+PE-LAL,La Libertad,,PE
+PE-LIM,Lima,,PE
+PE-PIU,Piura,,PE
+PE-SAM,San Martin,,PE
+PEAB4,Abancay,Apurimac,PE
+PEAQP,Arequipa,Arequipa,PE
+PEAYP,Ayacucho,Ayacucho,PE
+PEBAG,Bagua,Amazonas,PE
+PECAA,Chincha Alta,Ica,PE
+PECAS,Casma,Ancash,PE
+PECHH,Chachapoyas,Amazonas,PE
+PECHM,Chimbote,Ancash,PE
+PECUP,Chupaca,Junin,PE
+PEDES,Desaguadero,Puno,PE
+PEHNT,Huanta,Ayacucho,PE
+PEHUI,Huari,Ancash,PE
+PEHUZ,Huaraz,Ancash,PE
+PEILQ,Ilo,Moquegua,PE
+PEIQT,Iquitos,Loreto,PE
+PEJHY,Huancayo,Junin,PE
+PEJUL,Juliaca,Puno,PE
+PELIM,Lima,Lima,PE
+PEMBP,Moyobamba,San Martin,PE
+PEMLQ,Mollendo,Arequipa,PE
+PEMOQ,Moquegua,Moquegua,PE
+PEPCL,Pucallpa,Ucayali,PE
+PEPIU,Piura,Piura,PE
+PESIP,Satipo,Junin,PE
+PETRU,Trujillo,La Libertad,PE
+PEYMS,Yurimaguas,Loreto,PE
+PH-QUE,Quezon,,PH
+PHQZT,Quezon City,National Capital Region,PH
+PKISB,Islamabad,Islamabad,PK
+PY-5,Caaguazu,,PY
+PYAGT,Ciudad del Este,Alto Parana,PY
+PYCOO,Coronel Oviedo,Caaguazu,PY
+PYENO,Encarnacion,Itapua,PY
+PYFLM,Filadelfia,Boqueron,PY
+ROTGU,Târgu Jiu,Gorj,RO
+RU-AD,"Adygeya, Respublika",,RU
+RU-AL,"Altay, Respublika",,RU
+RU-ALT,Altayskiy kray,,RU
+RU-AMU,Amurskaya oblast',,RU
+RU-ARK,Arkhangel'skaya oblast',,RU
+RU-AST,Astrakhanskaya oblast',,RU
+RU-BA,"Bashkortostan, Respublika",,RU
+RU-BEL,Belgorodskaya oblast',,RU
+RU-BU,"Buryatiya, Respublika",,RU
+RU-CE,Chechenskaya Respublika,,RU
+RU-CHE,Chelyabinskaya oblast',,RU
+RU-CU,Chuvashskaya Respublika,,RU
+RU-DA,"Dagestan, Respublika",,RU
+RU-IN,"Ingushetiya, Respublika",,RU
+RU-IRK,Irkutskaya oblast',,RU
+RU-KAM,Kamchatskiy kray,,RU
+RU-KB,Kabardino-Balkarskaya Respublika,,RU
+RU-KC,Karachayevo-Cherkesskaya Respublika,,RU
+RU-KDA,Krasnodarskiy kray,,RU
+RU-KEM,Kemerovskaya oblast',,RU
+RU-KGD,Kaliningradskaya oblast',,RU
+RU-KGN,Kurganskaya oblast',,RU
+RU-KHA,Khabarovskiy kray,,RU
+RU-KHM,Khanty-Mansiyskiy avtonomnyy okrug,,RU
+RU-KK,"Khakasiya, Respublika",,RU
+RU-KLU,Kaluzhskaya oblast',,RU
+RU-KO,"Komi, Respublika",,RU
+RU-KOS,Kostromskaya oblast',,RU
+RU-KRS,Kurskaya oblast',,RU
+RU-KYA,Krasnoyarskiy kray,,RU
+RU-LEN,Leningradskaya oblast',,RU
+RU-LIP,Lipetskaya oblast',,RU
+RU-MAG,Magadanskaya oblast',,RU
+RU-ME,"Mariy El, Respublika",,RU
+RU-MO,"Mordoviya, Respublika",,RU
+RU-MOS,Moskovskaya oblast',,RU
+RU-MOW,Moskva,,RU
+RU-NEN,Nenetskiy avtonomnyy okrug,,RU
+RU-NGR,Novgorodskaya oblast',,RU
+RU-NIZ,Nizhegorodskaya oblast',,RU
+RU-NVS,Novosibirskaya oblast',,RU
+RU-OMS,Omskaya oblast',,RU
+RU-ORE,Orenburgskaya oblast',,RU
+RU-PER,Permskiy kray,,RU
+RU-PNZ,Penzenskaya oblast',,RU
+RU-PRI,Primorskiy kray,,RU
+RU-PSK,Pskovskaya oblast',,RU
+RU-ROS,Rostovskaya oblast',,RU
+RU-RYA,Ryazanskaya oblast',,RU
+RU-SA,"Saha, Respublika",,RU
+RU-SAK,Sakhalinskaya oblast',,RU
+RU-SAM,Samarskaya oblast',,RU
+RU-SAR,Saratovskaya oblast',,RU
+RU-SE,"Severnaya Osetiya, Respublika",,RU
+RU-SPE,Sankt-Peterburg,,RU
+RU-STA,Stavropol'skiy kray,,RU
+RU-SVE,Sverdlovskaya oblast',,RU
+RU-TA,"Tatarstan, Respublika",,RU
+RU-TAM,Tambovskaya oblast',,RU
+RU-TOM,Tomskaya oblast',,RU
+RU-TUL,Tul'skaya oblast',,RU
+RU-TY,"Tyva, Respublika",,RU
+RU-TYU,Tyumenskaya oblast',,RU
+RU-UD,Udmurtskaya Respublika,,RU
+RU-ULY,Ul'yanovskaya oblast',,RU
+RU-VGG,Volgogradskaya oblast',,RU
+RU-VLA,Vladimirskaya oblast',,RU
+RU-VLG,Vologodskaya oblast',,RU
+RU-VOR,Voronezhskaya oblast',,RU
+RU-YAN,Yamalo-Nenetskiy avtonomnyy okrug,,RU
+RU-YAR,Yaroslavskaya oblast',,RU
+RU-YEV,Yevreyskaya avtonomnaya oblast',,RU
+RU-ZAB,Zabaykal'skiy kray,,RU
+RUCSY,Cheboksary,Chuvashskaya Respublika,RU
+RUGRV,Grozny,Chechenskaya Respublika,RU
+RUKRR,Krasnodar,Krasnodarskiy kray,RU
+RUNOJ,Noyabrsk,Yamalo-Nenetskiy avtonomnyy okrug,RU
+RUVMS,Vladivostok,Primorskiy kray,RU
+SE-AC,Vasterbottens lan,,SE
+SE-BD,Norrbottens lan,,SE
+SE-E,Ostergotlands lan,,SE
+SE-F,Jonkopings lan,,SE
+SE-M,Skane lan,,SE
+SE-S,Varmlands lan,,SE
+SE-T,Orebro lan,,SE
+SE-W,Dalarnas lan,,SE
+SE-X,Gavleborgs lan,,SE
+SE-Y,Vasternorrlands lan,,SE
+SE-Z,Jamtlands lan,,SE
+SESKV,Skövde,Vastra Gotalands lan,SE
+SV-SA,Santa Ana,,SV
+UA-14,Donetska oblast,,UA
+UA-23,Zaporizka oblast,,UA
+UA-43,Avtonomna Respublika Krym,,UA
+UA-65,Khersonska oblast,,UA
+US-AK,Alaska,,US
+US-AL,Alabama,,US
+US-AR,Arkansas,,US
+US-AZ,Arizona,,US
+US-CA,California,,US
+US-CO,Colorado,,US
+US-CT,Connecticut,,US
+US-DC,District of Columbia,,US
+US-DE,Delaware,,US
+US-FL,Florida,,US
+US-GA,Georgia,,US
+US-HI,Hawaii,,US
+US-IA,Iowa,,US
+US-ID,Idaho,,US
+US-IL,Illinois,,US
+US-KS,Kansas,,US
+US-KY,Kentucky,,US
+US-MA,Massachusetts,,US
+US-MD,Maryland,,US
+US-ME,Maine,,US
+US-MI,Michigan,,US
+US-MN,Minnesota,,US
+US-MO,Missouri,,US
+US-MS,Mississippi,,US
+US-MT,Montana,,US
+US-NC,North Carolina,,US
+US-NE,Nebraska,,US
+US-NJ,New Jersey,,US
+US-NM,New Mexico,,US
+US-NV,Nevada,,US
+US-NY,New York,,US
+US-OH,Ohio,,US
+US-OK,Oklahoma,,US
+US-OR,Oregon,,US
+US-PA,Pennsylvania,,US
+US-SC,South Carolina,,US
+US-SD,South Dakota,,US
+US-TN,Tennessee,,US
+US-TX,Texas,,US
+US-UT,Utah,,US
+US-VA,Virginia,,US
+US-VT,Vermont,,US
+US-WA,Washington,,US
+US-WI,Wisconsin,,US
+US-WV,West Virginia,,US
+US-WY,Wyoming,,US
+US2KT,Kensington,Maryland,US
+US2OR,Orono,Maine,US
+US3LM,Lake City,Michigan,US
+US3XF,Boxford,Massachusetts,US
+US4MI,Miami,Arizona,US
+US5MP,Hampstead,New Hampshire,US
+US5RW,Ridgway,Colorado,US
+US6DW,Windham,Maine,US
+US6TS,Pittsburg,New Hampshire,US
+US7LV,Louisville,Alabama,US
+US7MK,Monkton,Vermont,US
+US8EQ,Beaver,Utah,US
+US8IS,Sister Bay,Wisconsin,US
+USA4R,Argusville,North Dakota,US
+USAAC,Bloomfield,Connecticut,US
+USAAR,Culpeper,Virginia,US
+USABA,Oldsmar,Florida,US
+USABI,Abilene,Texas,US
+USABQ,Albuquerque,New Mexico,US
+USABR,Aberdeen,South Dakota,US
+USABY,Albany,Georgia,US
+USACT,Waco,Texas,US
+USACU,Canton,Massachusetts,US
+USACV,Arcata,California,US
+USACZ,Conway,South Carolina,US
+USAD7,Andover,Minnesota,US
+USADA,Arkadelphia,Arkansas,US
+USADF,Cordele,Georgia,US
+USADL,Andalusia,Alabama,US
+USADM,Ardmore,Oklahoma,US
+USADQ,Kodiak,Alaska,US
+USADT,Ada,Oklahoma,US
+USAER,Ayer,Massachusetts,US
+USAEV,Asheville,North Carolina,US
+USAFL,Bluefield,West Virginia,US
+USAG2,Arroyo Grande,California,US
+USAGS,Augusta,Georgia,US
+USAGU,Augusta,Kentucky,US
+USAHN,Athens,Georgia,US
+USAHO,Athol,Massachusetts,US
+USAIA,Alliance,Nebraska,US
+USAIH,Alliance,Ohio,US
+USAIY,Atlantic City,New Jersey,US
+USAKD,Lake Dallas,Texas,US
+USAKH,Akron,Ohio,US
+USALA,Albany,California,US
+USALB,Albany,New York,US
+USALD,Ashland,Virginia,US
+USALM,Alamogordo,New Mexico,US
+USALO,Waterloo,Iowa,US
+USALW,Walla Walla,Washington,US
+USALX,Alexander City,Alabama,US
+USAMA,Amarillo,Texas,US
+USAMS,Amsterdam,New York,US
+USAMW,Ames,Iowa,US
+USAMX,Amesbury,Massachusetts,US
+USANA,Anaheim,California,US
+USANB,Anniston,Alabama,US
+USANC,Anchorage,Alaska,US
+USANL,Ashland,Kentucky,US
+USANP,Annapolis,Maryland,US
+USANQ,Angola,Indiana,US
+USANR,Andover,Massachusetts,US
+USANW,Avon,Colorado,US
+USAOO,Altoona,Pennsylvania,US
+USAOU,Avalon,California,US
+USAPF,Naples,Florida,US
+USAPN,Alpena,Michigan,US
+USAPP,Appleton,Minnesota,US
+USARA,New Iberia,Louisiana,US
+USARB,Ann Arbor,Michigan,US
+USARJ,Arlington,Texas,US
+USARP,Arlington,Virginia,US
+USART,Watertown,New York,US
+USARV,Minocqua,Wisconsin,US
+USARX,Asbury Park,New Jersey,US
+USASH,Nashua,New Hampshire,US
+USASI,Ashland,Oregon,US
+USAST,Astoria,Oregon,US
+USATA,Athens,Alabama,US
+USATL,Atlanta,Georgia,US
+USATO,Athens,Ohio,US
+USATS,Artesia,New Mexico,US
+USATW,Appleton,Wisconsin,US
+USAUB,Auburn,New York,US
+USAUC,Aurora,Colorado,US
+USAUG,Augusta,Maine,US
+USAUI,Auburn,Indiana,US
+USAUM,Austin,Minnesota,US
+USAUS,Austin,Texas,US
+USAUW,Wausau,Wisconsin,US
+USAUZ,Aurora,Illinois,US
+USAVA,Arvada,Colorado,US
+USAWN,Allentown,Pennsylvania,US
+USAXN,Alexandria,Minnesota,US
+USAXR,Alexandria,Virginia,US
+USAXX,Angel Fire,New Mexico,US
+USAYK,Albany,Oregon,US
+USAYS,Waycross,Georgia,US
+USAYZ,Amityville,New York,US
+USAZC,Alvin,Texas,US
+USAZO,Kalamazoo,Michigan,US
+USAZS,Sierra Vista,Arizona,US
+USB2L,Bloomington,Illinois,US
+USB2R,Berrien Springs,Michigan,US
+USB99,Buffalo,Oklahoma,US
+USBAA,Bad Axe,Michigan,US
+USBAF,Westfield,Massachusetts,US
+USBAL,Baltimore,Maryland,US
+USBB6,Barnstable,Massachusetts,US
+USBB9,Bassett,Nebraska,US
+USBBI,Bradenton,Florida,US
+USBBR,Brattleboro,Vermont,US
+USBCT,Boca Raton,Florida,US
+USBCY,Bay City,Michigan,US
+USBDJ,Biddeford,Maine,US
+USBDR,Bridgeport,Connecticut,US
+USBEQ,Beachwood,Ohio,US
+USBEX,Bethlehem,Pennsylvania,US
+USBF5,Brimfield,Massachusetts,US
+USBFF,Scottsbluff,Nebraska,US
+USBFL,Bakersfield,California,US
+USBFS,Bristol,Virginia,US
+USBFT,Beaufort,South Carolina,US
+USBGE,Bainbridge,Georgia,US
+USBGK,Brighton,Colorado,US
+USBGN,Bennington,Vermont,US
+USBGR,Bangor,Maine,US
+USBHM,Birmingham,Alabama,US
+USBIA,Batavia,New York,US
+USBIE,Beatrice,Nebraska,US
+USBIH,Bishop,California,US
+USBIL,Billings,Montana,US
+USBIO,Binghamton,New York,US
+USBIS,Bismarck,North Dakota,US
+USBIX,Biloxi,Mississippi,US
+USBJC,Broomfield,Colorado,US
+USBJF,Bedford,New York,US
+USBJI,Bemidji,Minnesota,US
+USBJX,Bellingham,Massachusetts,US
+USBKW,Beckley,West Virginia,US
+USBKX,Brookings,South Dakota,US
+USBL8,Bolton,Connecticut,US
+USBLI,Bellingham,Washington,US
+USBLW,Waimanalo,Hawaii,US
+USBMA,Brookline,Massachusetts,US
+USBMG,Bloomington,Indiana,US
+USBMN,Bloomfield,New Jersey,US
+USBMQ,Belmont,North Carolina,US
+USBMS,Billerica,Massachusetts,US
+USBMV,Bessemer,Alabama,US
+USBNA,Nashville,Tennessee,US
+USBNE,Blaine,Minnesota,US
+USBNG,Banning,California,US
+USBNI,Burnsville,North Carolina,US
+USBNT,Bentonville,Arkansas,US
+USBNV,Bensenville,Illinois,US
+USBO7,Boise City,Oklahoma,US
+USBOI,Boise,Idaho,US
+USBOL,Bolton,Massachusetts,US
+USBOO,Booneville,Mississippi,US
+USBOS,Boston,Massachusetts,US
+USBPT,Beaumont,Texas,US
+USBQA,Bowie,Maryland,US
+USBQI,Bloomington,Minnesota,US
+USBRD,Brainerd,Minnesota,US
+USBRL,Burlington,Iowa,US
+USBRO,Brownsville,Texas,US
+USBT3,Bridgton,Maine,US
+USBTA,Batavia,Illinois,US
+USBTC,Braintree,Massachusetts,US
+USBTL,Battle Creek,Michigan,US
+USBTM,Butte,Montana,US
+USBTP,Butler,Pennsylvania,US
+USBTR,Baton Rouge,Louisiana,US
+USBTV,Burlington,Vermont,US
+USBUD,Bude,Mississippi,US
+USBUF,Buffalo,New York,US
+USBUN,Buena Park,California,US
+USBUR,Burbank,California,US
+USBVE,Bellevue,Washington,US
+USBVH,Beverly Hills,California,US
+USBVO,Bartlesville,Oklahoma,US
+USBVW,Beaverton,Oregon,US
+USBVX,Beaver,Oklahoma,US
+USBWD,Brownwood,Texas,US
+USBWG,Bowling Green,Kentucky,US
+USBWO,Bowling Green,Ohio,US
+USBY2,Berry,Alabama,US
+USBYB,Boynton Beach,Florida,US
+USBYO,Burnsville,Minnesota,US
+USBYX,Baxley,Georgia,US
+USBZL,Bristol,Vermont,US
+USBZN,Bozeman,Montana,US
+USBZO,Bend,Oregon,US
+USC3N,Cheyenne,Oklahoma,US
+USC5E,Centreville,Maryland,US
+USC72,Columbia,Louisiana,US
+USCAD,Cadillac,Michigan,US
+USCAE,Columbia,South Carolina,US
+USCAL,Calais,Maine,US
+USCBB,Chambersburg,Pennsylvania,US
+USCBF,Council Bluffs,Iowa,US
+USCBH,Cambridge,Ohio,US
+USCBK,Colby,Kansas,US
+USCC2,Cape Coral,Florida,US
+USCCO,Canton,Ohio,US
+USCCR,Concord,California,US
+USCCV,Colchester,Vermont,US
+USCDC,Cedar City,Utah,US
+USCDE,Camden,New Jersey,US
+USCDH,Camden,Arkansas,US
+USCDO,Chardon,Ohio,US
+USCDX,Caldwell,Idaho,US
+USCEK,Cerritos,California,US
+USCEY,Murray,Kentucky,US
+USCEZ,Cortez,Colorado,US
+USCFD,Bryan,Texas,US
+USCFM,Columbia,Mississippi,US
+USCFW,Clermont,Florida,US
+USCGB,Coral Gables,Florida,US
+USCGI,Cape Girardeau,Missouri,US
+USCGZ,Casa Grande,Arizona,US
+USCH3,Chino Hills,California,US
+USCHA,Chattanooga,Tennessee,US
+USCHE,Chapel Hill,North Carolina,US
+USCHG,Cheboygan,Michigan,US
+USCHI,Chicago,Illinois,US
+USCHO,Charlottesville,Virginia,US
+USCHS,Charleston,South Carolina,US
+USCHV,Cherry Valley,California,US
+USCIC,Chico,California,US
+USCID,Cedar Rapids,Iowa,US
+USCIY,Chillicothe,Ohio,US
+USCKB,Clarksburg,West Virginia,US
+USCKN,Crookston,Minnesota,US
+USCKO,Colebrook,New Hampshire,US
+USCKU,Clarks Summit,Pennsylvania,US
+USCKV,Clarksville,Tennessee,US
+USCLB,Clinton,Connecticut,US
+USCLD,Carlsbad,California,US
+USCLE,Cleveland,Ohio,US
+USCLL,College Station,Texas,US
+USCLR,Calipatria,California,US
+USCLT,Charlotte,North Carolina,US
+USCLW,Clearwater,Florida,US
+USCMD,Chelmsford,Massachusetts,US
+USCMG,Cumming,Georgia,US
+USCMH,Columbus,Ohio,US
+USCMI,Champaign,Illinois,US
+USCND,Canandaigua,New York,US
+USCNM,Carlsbad,New Mexico,US
+USCNQ,Canton,North Carolina,US
+USCOB,Coos Bay,Oregon,US
+USCOE,Coeur d'Alene,Idaho,US
+USCOI,Cocoa,Florida,US
+USCON,Concord,New Hampshire,US
+USCOS,Colorado Springs,Colorado,US
+USCOU,Columbia,Missouri,US
+USCP9,Camp Verde,Arizona,US
+USCPF,Chippewa Falls,Wisconsin,US
+USCPK,Cedar Park,Texas,US
+USCPR,Casper,Wyoming,US
+USCQ5,Cedar,Michigan,US
+USCQT,Clinton,Tennessee,US
+USCQV,Cleveland,Georgia,US
+USCRA,Centralia,Washington,US
+USCRD,Cedar Falls,Iowa,US
+USCRP,Corpus Christi,Texas,US
+USCRR,Carrollton,Georgia,US
+USCRW,Charleston,West Virginia,US
+USCRZ,Ceres,California,US
+USCSE,Crested Butte,Colorado,US
+USCSG,Columbus,Georgia,US
+USCSK,Castle Rock,Colorado,US
+USCSL,San Luis Obispo,California,US
+USCSV,Crossville,Tennessee,US
+USCUL,Cullman,Alabama,US
+USCUO,Cupertino,California,US
+USCVB,Coralville,Iowa,US
+USCVD,Cleveland,Mississippi,US
+USCVG,Cincinnati,Ohio,US
+USCVK,Covington,Kentucky,US
+USCVL,Corvallis,Oregon,US
+USCVN,Clovis,New Mexico,US
+USCVS,Clovis,California,US
+USCWH,Chatsworth,California,US
+USCWT,Covington,Louisiana,US
+USCXO,Conroe,Texas,US
+USCXW,Centerville,Ohio,US
+USCY2,The Colony,Texas,US
+USCYI,Cloverdale,California,US
+USCYQ,Cypress,California,US
+USCYS,Cheyenne,Wyoming,US
+USCZE,Corona,California,US
+USCZM,Costa Mesa,California,US
+USD5W,Dagsboro,Delaware,US
+USDAB,Daytona Beach,Florida,US
+USDAE,Dallas,Oregon,US
+USDAL,Dallas,Texas,US
+USDAW,Dawson,Georgia,US
+USDAY,Dayton,Ohio,US
+USDBB,Darby,Pennsylvania,US
+USDBQ,Dubuque,Iowa,US
+USDC2,Dale City,Virginia,US
+USDC7,Dove Creek,Colorado,US
+USDCG,Decatur,Georgia,US
+USDCU,Decatur,Alabama,US
+USDDC,Dodge City,Kansas,US
+USDEC,Decatur,Illinois,US
+USDED,Dedham,Massachusetts,US
+USDEL,Delaware,Ohio,US
+USDEN,Denver,Colorado,US
+USDEO,Dearborn,Michigan,US
+USDET,Detroit,Michigan,US
+USDEU,Decatur,Texas,US
+USDEW,DeWitt,New York,US
+USDEX,Deer Park,Texas,US
+USDGA,Duluth,Georgia,US
+USDGV,Douglasville,Georgia,US
+USDH2,Durham,New Hampshire,US
+USDHN,Dothan,Alabama,US
+USDIK,Dickinson,North Dakota,US
+USDJN,Delta Junction,Alaska,US
+USDLH,Duluth,Minnesota,US
+USDLS,The Dalles,Oregon,US
+USDLT,Deltona,Florida,US
+USDLW,Middletown,California,US
+USDMA,Del Mar,California,US
+USDMO,Sedalia,Missouri,US
+USDMP,Demopolis,Alabama,US
+USDNN,Dalton,Georgia,US
+USDNP,Derry,New Hampshire,US
+USDOT,DeSoto,Texas,US
+USDPB,Derby,Kansas,US
+USDQT,Dartmouth,Massachusetts,US
+USDRO,Durango,Colorado,US
+USDRT,Del Rio,Texas,US
+USDRV,Dover,New Hampshire,US
+USDSI,Destin,Florida,US
+USDSM,Des Moines,Iowa,US
+USDTN,Denton,Texas,US
+USDUA,Durant,Oklahoma,US
+USDUC,Duncan,Oklahoma,US
+USDUG,Douglas,Arizona,US
+USDUR,Durham,North Carolina,US
+USDVK,Danville,Kentucky,US
+USDVL,Devils Lake,North Dakota,US
+USDVN,Davenport,Iowa,US
+USE9S,Eureka Springs,Arkansas,US
+USEAB,East Bridgewater,Massachusetts,US
+USEAR,Kearney,Nebraska,US
+USEAT,Wenatchee,Washington,US
+USEAU,Eau Claire,Wisconsin,US
+USEB8,Eagle Butte,South Dakota,US
+USEBR,East Brunswick,New Jersey,US
+USECG,Elizabeth City,North Carolina,US
+USECO,El Centro,California,US
+USECW,Enumclaw,Washington,US
+USEDE,Edenton,North Carolina,US
+USEDL,Allendale,South Carolina,US
+USEDN,Edison,New Jersey,US
+USEDQ,Edinburg,Texas,US
+USEEN,Keene,New Hampshire,US
+USEEZ,Peetz,Colorado,US
+USEF3,Eufaula,Oklahoma,US
+USEGV,Eagle River,Wisconsin,US
+USEHT,East Hartford,Connecticut,US
+USEKA,Eureka,California,US
+USEKI,Elkhart,Indiana,US
+USEKO,Elko,Nevada,US
+USEKX,Elizabethtown,Kentucky,US
+USELC,Euless,Texas,US
+USELD,El Dorado,Arkansas,US
+USELM,Elmira,New York,US
+USELN,Ellensburg,Washington,US
+USELP,El Paso,Texas,US
+USELS,El Segundo,California,US
+USEM8,Meeteetse,Wyoming,US
+USENA,Kenai,Alaska,US
+USENF,Enfield,Connecticut,US
+USENW,Kenosha,Wisconsin,US
+USEOD,Edmond,Oklahoma,US
+USEOG,East Orange,New Jersey,US
+USEQ4,East Lansing,Michigan,US
+USEQB,Bethel,Maine,US
+USER2,Elk River,Minnesota,US
+USERI,Erie,Pennsylvania,US
+USERV,Kerrville,Texas,US
+USESC,Escanaba,Michigan,US
+USESF,Alexandria,Louisiana,US
+USESL,East Saint Louis,Illinois,US
+USETM,Easton,Massachusetts,US
+USEUG,Eugene,Oregon,US
+USEVV,Evansville,Indiana,US
+USEWN,New Bern,North Carolina,US
+USEWR,Newark,New Jersey,US
+USEXE,Exeter,New Hampshire,US
+USEYL,Beryl,Utah,US
+USEYW,Key West,Florida,US
+USFAI,Fairbanks,Alaska,US
+USFAM,Farmington,Missouri,US
+USFAR,Fargo,North Dakota,US
+USFAT,Fresno,California,US
+USFAW,Farwell,Texas,US
+USFAY,Fayetteville,North Carolina,US
+USFBA,Fairborn,Ohio,US
+USFBL,Faribault,Minnesota,US
+USFBX,Farmers Branch,Texas,US
+USFCA,Kalispell,Montana,US
+USFDK,Frederick,Maryland,US
+USFDU,Fridley,Minnesota,US
+USFDY,Findlay,Ohio,US
+USFEB,Fernandina Beach,Florida,US
+USFFI,Fairfield,Connecticut,US
+USFFM,Fergus Falls,Minnesota,US
+USFHM,Framingham,Massachusetts,US
+USFIL,Fillmore,Utah,US
+USFIT,Fitchburg,Massachusetts,US
+USFIW,Friendswood,Texas,US
+USFIX,Frisco,Texas,US
+USFLD,Fond du Lac,Wisconsin,US
+USFLG,Flagstaff,Arizona,US
+USFLL,Fort Lauderdale,Florida,US
+USFLO,Florence,South Carolina,US
+USFMH,Falmouth,Massachusetts,US
+USFMN,Farmington,New Mexico,US
+USFMY,Fort Myers,Florida,US
+USFNC,Fremont,California,US
+USFNE,Florence,Alabama,US
+USFNL,Fort Collins,Colorado,US
+USFNT,Flint,Michigan,US
+USFOD,Fort Dodge,Iowa,US
+USFOT,Florissant,Missouri,US
+USFPK,Forest Park,Ohio,US
+USFPR,Fort Pierce,Florida,US
+USFQA,Bloomfield Township,Michigan,US
+USFQL,Franklin,North Carolina,US
+USFQZ,Falmouth,Kentucky,US
+USFRR,Front Royal,Virginia,US
+USFSD,Sioux Falls,South Dakota,US
+USFSL,Forest Lake,Minnesota,US
+USFSM,Fort Smith,Arkansas,US
+USFUA,Falmouth,Maine,US
+USFUL,Fullerton,California,US
+USFUO,Belle Fourche,South Dakota,US
+USFVC,Fountain Valley,California,US
+USFWA,Fort Wayne,Indiana,US
+USFWB,Fort Walton Beach,Florida,US
+USFWT,Fort Worth,Texas,US
+USFXG,Fredericksburg,Texas,US
+USFXX,Fairfax,Virginia,US
+USFYT,Fayette,Alabama,US
+USFYV,Fayetteville,Arkansas,US
+USGAD,Gadsden,Alabama,US
+USGBA,Globe,Arizona,US
+USGBD,Great Bend,Kansas,US
+USGBG,Galesburg,Illinois,US
+USGBM,Glen Burnie,Maryland,US
+USGBO,Greensboro,North Carolina,US
+USGBU,Grantsburg,Wisconsin,US
+USGCC,Gillette,Wyoming,US
+USGCK,Garden City,Kansas,US
+USGDA,Glendale,Arizona,US
+USGDP,Grand Prairie,Texas,US
+USGDU,Grundy,Virginia,US
+USGDV,Glendive,Montana,US
+USGEG,Spokane,Washington,US
+USGFK,Grand Forks,North Dakota,US
+USGFL,Glens Falls,New York,US
+USGGR,Garden Grove,California,US
+USGHH,Gorham,Maine,US
+USGIR,Gilroy,California,US
+USGJT,Grand Junction,Colorado,US
+USGLD,Goodland,Kansas,US
+USGLK,Glen Rock,New Jersey,US
+USGLS,Galveston,Texas,US
+USGLT,Greenbelt,Maryland,US
+USGNV,Gainesville,Florida,US
+USGOE,Golden,Colorado,US
+USGOT,Groton,Massachusetts,US
+USGPT,Gulfport,Mississippi,US
+USGPZ,Grand Rapids,Minnesota,US
+USGRB,Green Bay,Wisconsin,US
+USGRD,Greenwood,South Carolina,US
+USGRG,Gray,Maine,US
+USGRH,Greenwich,Connecticut,US
+USGRI,Grand Island,Nebraska,US
+USGRR,Grand Rapids,Michigan,US
+USGRV,Grays River,Washington,US
+USGRX,Garland,Texas,US
+USGSB,Goldsboro,North Carolina,US
+USGSG,Glasgow,Montana,US
+USGTF,Great Falls,Montana,US
+USGTS,Greeneville,Tennessee,US
+USGTW,Georgetown,Texas,US
+USGTY,Gettysburg,Pennsylvania,US
+USGUC,Gunnison,Colorado,US
+USGUF,Gulf Shores,Alabama,US
+USGUY,Guymon,Oklahoma,US
+USGV4,Greenwood Village,Colorado,US
+USGV6,Green Valley,Arizona,US
+USGV9,Greenville,South Carolina,US
+USGVK,Gloversville,New York,US
+USGVL,Gainesville,Georgia,US
+USGVT,Greenville,Texas,US
+USGWK,Girdwood,Alaska,US
+USGWO,Greenwood,Mississippi,US
+USGWP,Egg Harbor Township,New Jersey,US
+USGWS,Glenwood Springs,Colorado,US
+USGXT,Georgetown,Massachusetts,US
+USGXY,Greeley,Colorado,US
+USGYY,Gary,Indiana,US
+USGZO,Grafton,Massachusetts,US
+USH8A,Harrison,Maine,US
+USHAH,Hahnville,Louisiana,US
+USHAR,Harrisburg,Pennsylvania,US
+USHAV,Haverhill,Massachusetts,US
+USHAX,Hampton,New Hampshire,US
+USHBG,Hattiesburg,Mississippi,US
+USHBL,Hannibal,Missouri,US
+USHBV,Harrisonburg,Virginia,US
+USHCA,Big Spring,Texas,US
+USHCT,Hackettstown,New Jersey,US
+USHDU,Hudson,New Hampshire,US
+USHDV,Hendersonville,Tennessee,US
+USHEP,Hempstead,New York,US
+USHEZ,Natchez,Mississippi,US
+USHFD,Hartford,Connecticut,US
+USHGR,Hagerstown,Maryland,US
+USHHA,Ashburnham,Massachusetts,US
+USHHH,Hilton Head Island,South Carolina,US
+USHIG,Higganum,Connecticut,US
+USHKY,Hickory,North Carolina,US
+USHLG,Wheeling,West Virginia,US
+USHLM,Holland,Michigan,US
+USHLN,Helena,Montana,US
+USHLO,Hammond,Louisiana,US
+USHMN,Hammond,Indiana,US
+USHNF,Hanford,California,US
+USHNL,Honolulu,Hawaii,US
+USHNU,Huntington,West Virginia,US
+USHNV,Hampton,Virginia,US
+USHNW,Hornell,New York,US
+USHNZ,Henderson,Nevada,US
+USHOB,Hobbs,New Mexico,US
+USHOM,Homer,Alaska,US
+USHON,Huron,South Dakota,US
+USHOT,Hot Springs,Arkansas,US
+USHOU,Houston,Texas,US
+USHPY,Baytown,Texas,US
+USHPZ,High Point,North Carolina,US
+USHR6,Harlan,Kentucky,US
+USHRD,Hardin,Montana,US
+USHRL,Harlingen,Texas,US
+USHRO,Harrison,Arkansas,US
+USHRV,Herndon,Virginia,US
+USHSB,Harrisburg,Illinois,US
+USHSI,Hastings,Nebraska,US
+USHSS,High Springs,Florida,US
+USHSV,Huntsville,Alabama,US
+USHTD,Huntington Beach,California,US
+USHTK,Hutchinson,Kansas,US
+USHTM,Hartwell,Georgia,US
+USHUF,Terre Haute,Indiana,US
+USHUG,Hugo,Oklahoma,US
+USHUM,Houma,Louisiana,US
+USHUO,Hudson,Ohio,US
+USHVA,Hoover,Alabama,US
+USHVG,Highland Village,Texas,US
+USHVJ,Hardeeville,South Carolina,US
+USHVN,New Haven,Connecticut,US
+USHWA,Homewood,Alabama,US
+USHWO,Hollywood,Florida,US
+USHX9,Haxtun,Colorado,US
+USHYK,Holyoke,Colorado,US
+USHYS,Hays,Kansas,US
+USHYV,Hayesville,North Carolina,US
+USHZL,Hazleton,Pennsylvania,US
+USIAO,Cotati,California,US
+USIBB,Hibbing,Minnesota,US
+USICT,Wichita,Kansas,US
+USIDA,Idaho Falls,Idaho,US
+USIFP,Bullhead City,Arizona,US
+USIGD,Ridgecrest,California,US
+USIHT,Winchester,Massachusetts,US
+USIJX,Jacksonville,Illinois,US
+USIL3,Idalia,Colorado,US
+USILC,Charleston,Illinois,US
+USILD,Midland,Michigan,US
+USILE,Killeen,Texas,US
+USILG,Wilmington,Delaware,US
+USILL,Willmar,Minnesota,US
+USILM,Wilmington,North Carolina,US
+USIND,Indianapolis,Indiana,US
+USING,Inglewood,California,US
+USINT,Winston-Salem,North Carolina,US
+USIOC,Indio,California,US
+USIOW,Iowa City,Iowa,US
+USIPT,Williamsport,Pennsylvania,US
+USIRK,Kirksville,Missouri,US
+USIRT,Irving,Texas,US
+USISB,Ishpeming,Michigan,US
+USISN,Williston,North Dakota,US
+USITH,Ithaca,New York,US
+USITO,Hilo,Hawaii,US
+USIUO,Henrico,Virginia,US
+USIVD,Riverside,Illinois,US
+USIVN,Irvine,California,US
+USIXG,Foxborough,Massachusetts,US
+USIYH,Miami Beach,Florida,US
+USIYK,Inyokern,California,US
+USJAN,Jackson,Mississippi,US
+USJAO,Jacksonville,Alabama,US
+USJAP,Jasper,Indiana,US
+USJAX,Jacksonville,Florida,US
+USJBR,Jonesboro,Arkansas,US
+USJBS,Pleasanton,California,US
+USJBY,Saint Johnsbury,Vermont,US
+USJCI,Johnson City,Tennessee,US
+USJDA,John Day,Oregon,US
+USJEA,Jeannette,Pennsylvania,US
+USJEC,Jersey City,New Jersey,US
+USJEF,Jefferson City,Missouri,US
+USJER,Jerome,Idaho,US
+USJFV,Jeffersonville,Indiana,US
+USJGT,Belmont,Massachusetts,US
+USJGX,Glendale,California,US
+USJHW,Jamestown,New York,US
+USJHY,Cambridge,Massachusetts,US
+USJKV,Jacksonville,Texas,US
+USJLC,Jellico,Tennessee,US
+USJLH,Arlington Heights,Illinois,US
+USJLN,Joplin,Missouri,US
+USJMS,Jamestown,North Dakota,US
+USJNP,Newport Beach,California,US
+USJNU,Juneau,Alaska,US
+USJOR,Orange,California,US
+USJOT,Joliet,Illinois,US
+USJST,Johnstown,Pennsylvania,US
+USJVL,Janesville,Wisconsin,US
+USJWS,Cusseta,Alabama,US
+USK5T,Kinston,North Carolina,US
+USKA7,Kailua,Hawaii,US
+USKAE,Kake,Alaska,US
+USKCK,Kansas City,Kansas,US
+USKFT,West Frankfort,Illinois,US
+USKHE,Kaneohe,Hawaii,US
+USKHH,Kailua-Kona,Hawaii,US
+USKHJ,Oak Hill,West Virginia,US
+USKI2,Kingsport,Tennessee,US
+USKN2,Keene,Texas,US
+USKNL,Kingsland,Georgia,US
+USKNP,Kannapolis,North Carolina,US
+USKNS,Kingston,Pennsylvania,US
+USKPD,King of Prussia,Pennsylvania,US
+USKTG,Kittanning,Pennsylvania,US
+USKTX,Katy,Texas,US
+USKWC,Kennewick,Washington,US
+USKXK,Kittery,Maine,US
+USKY3,Keyser,West Virginia,US
+USKZY,Louisa,Kentucky,US
+USL5P,College Place,Washington,US
+USLAF,Lafayette,Indiana,US
+USLAL,Lakeland,Florida,US
+USLAN,Lansing,Michigan,US
+USLAP,La Plata,Maryland,US
+USLAR,Laramie,Wyoming,US
+USLAS,Las Vegas,Nevada,US
+USLAW,Lawton,Oklahoma,US
+USLAX,Los Angeles,California,US
+USLBB,Lubbock,Texas,US
+USLBF,North Platte,Nebraska,US
+USLBJ,Calabasas,California,US
+USLBN,Lebanon,Tennessee,US
+USLBT,Lumberton,North Carolina,US
+USLCB,Lucerne Valley,California,US
+USLCH,Lake Charles,Louisiana,US
+USLCI,Laconia,New Hampshire,US
+USLCW,Lincolnwood,Illinois,US
+USLDJ,Linden,New Jersey,US
+USLDN,London,Ohio,US
+USLDQ,Lead,South Dakota,US
+USLEE,Leesburg,Florida,US
+USLEL,Lexington,Tennessee,US
+USLEX,Lexington,Kentucky,US
+USLFK,Lufkin,Texas,US
+USLFT,Lafayette,Louisiana,US
+USLFX,La Feria,Texas,US
+USLGB,Long Beach,California,US
+USLGD,La Grande,Oregon,US
+USLGH,Laughlin,Nevada,US
+USLGU,Logan,Utah,US
+USLGX,La Grange,Texas,US
+USLIA,Lima,Ohio,US
+USLIT,Little Rock,Arkansas,US
+USLIX,Livingston,Texas,US
+USLJK,Lakewood,Colorado,US
+USLJL,La Jolla,California,US
+USLL2,Llano,Texas,US
+USLM7,Leamington,Utah,US
+USLMM,Calumet,Michigan,US
+USLMR,Leominster,Massachusetts,US
+USLMT,Klamath Falls,Oregon,US
+USLND,Lander,Wyoming,US
+USLNG,Longmont,Colorado,US
+USLNK,Lincoln,Nebraska,US
+USLNS,Lancaster,Pennsylvania,US
+USLOD,Londonderry,New Hampshire,US
+USLOE,Lowell,Massachusetts,US
+USLOG,Longview,Washington,US
+USLOL,Lovelock,Nevada,US
+USLOP,Lockport,New York,US
+USLOQ,Live Oak,Florida,US
+USLOR,Lorain,Ohio,US
+USLOV,Loveland,Colorado,US
+USLPC,Lompoc,California,US
+USLPH,La Pine,Oregon,US
+USLQQ,Lakewood,California,US
+USLRD,Laredo,Texas,US
+USLRE,Claremore,Oklahoma,US
+USLRM,Laurel,Maryland,US
+USLRP,Lake Orion,Michigan,US
+USLRU,Las Cruces,New Mexico,US
+USLRW,Lawrenceville,Georgia,US
+USLSE,La Crosse,Wisconsin,US
+USLTL,Littleton,New Hampshire,US
+USLTO,Littleton,Colorado,US
+USLTS,Altus,Oklahoma,US
+USLUE,Louisville,Colorado,US
+USLUI,Louisville,Kentucky,US
+USLUJ,Mount Laurel,New Jersey,US
+USLUL,Laurel,Mississippi,US
+USLVA,Lakeville,Minnesota,US
+USLVI,Livonia,Michigan,US
+USLWB,Lewisburg,West Virginia,US
+USLWC,Lawrence,Kansas,US
+USLWH,Lake Worth,Florida,US
+USLWJ,Lawndale,California,US
+USLWL,Wells,Nevada,US
+USLWS,Lewiston,Idaho,US
+USLXG,Lexington,North Carolina,US
+USLXI,Lexington,Massachusetts,US
+USLXN,Lexington,Nebraska,US
+USLXX,Los Gatos,California,US
+USLYH,Lynchburg,Virginia,US
+USLZL,Ellendale,North Dakota,US
+USLZN,Lynn,Massachusetts,US
+USM7Y,Midway,Utah,US
+USMAF,Midland,Texas,US
+USMAS,Mansfield,Pennsylvania,US
+USMBA,Millbrae,California,US
+USMBB,Marlboro,New Jersey,US
+USMBL,Manistee,Michigan,US
+USMC5,Missouri City,Texas,US
+USMCE,Merced,California,US
+USMCK,McCook,Nebraska,US
+USMCN,Macon,Georgia,US
+USMCT,McKinney,Texas,US
+USMCW,Mason City,Iowa,US
+USMDH,Carbondale,Illinois,US
+USMDM,Madras,Oregon,US
+USMEA,Mentor,Ohio,US
+USMEI,Meridian,Mississippi,US
+USMEK,Mappsville,Virginia,US
+USMEM,Memphis,Tennessee,US
+USMEO,Manteo,North Carolina,US
+USMES,Minneapolis,Minnesota,US
+USMEU,Metuchen,New Jersey,US
+USMF3,Moorefield,West Virginia,US
+USMFD,Mansfield,Ohio,US
+USMFR,Medford,Oregon,US
+USMFU,Murfreesboro,Tennessee,US
+USMFW,Milford,New Hampshire,US
+USMG5,Malaga,Washington,US
+USMGC,Michigan City,Indiana,US
+USMGE,Marietta,Georgia,US
+USMGM,Montgomery,Alabama,US
+USMGW,Morgantown,West Virginia,US
+USMHE,Mitchell,South Dakota,US
+USMHK,Manhattan,Kansas,US
+USMHR,Morehead,Kentucky,US
+USMHT,Manchester,New Hampshire,US
+USMIA,Miami,Florida,US
+USMIE,Muncie,Indiana,US
+USMIW,Marshalltown,Iowa,US
+USMJK,Morro Bay,California,US
+USMJL,Moscow,Idaho,US
+USMJQ,Jackson,Minnesota,US
+USMJU,Monmouth Junction,New Jersey,US
+USMJV,Morgan Hill,California,US
+USMKA,Minnetonka,Minnesota,US
+USMKC,Kansas City,Missouri,US
+USMKE,Milwaukee,Wisconsin,US
+USMKG,Muskegon,Michigan,US
+USMKL,Jackson,Tennessee,US
+USMKO,Muskogee,Oklahoma,US
+USMKT,Mankato,Minnesota,US
+USMLB,Melbourne,Florida,US
+USMLI,Moline,Illinois,US
+USMLO,Melrose,Massachusetts,US
+USMLR,Montclair,New Jersey,US
+USMLS,Miles City,Montana,US
+USMLU,Monroe,Louisiana,US
+USMMC,McMinnville,Oregon,US
+USMMM,Menomonie,Wisconsin,US
+USMMR,Miramar,Florida,US
+USMNF,Marianna,Florida,US
+USMNH,Manhattan,New York,US
+USMNN,Marion,Ohio,US
+USMNS,Mansfield,Massachusetts,US
+USMNZ,Manassas,Virginia,US
+USMOB,Mobile,Alabama,US
+USMOD,Modesto,California,US
+USMOE,Monroe,Georgia,US
+USMOI,Monroe,Michigan,US
+USMOP,Mount Pleasant,Michigan,US
+USMOT,Minot,North Dakota,US
+USMPI,Montpelier,Vermont,US
+USMPJ,Morrilton,Arkansas,US
+USMQB,Macomb,Illinois,US
+USMQK,Moorpark,California,US
+USMQT,Marquette,Michigan,US
+USMQY,Smyrna,Tennessee,US
+USMRB,Martinsburg,West Virginia,US
+USMRM,Merrimack,New Hampshire,US
+USMSC,Mesa,Arizona,US
+USMSN,Madison,Wisconsin,US
+USMSO,Missoula,Montana,US
+USMSQ,Mesquite,Texas,US
+USMSS,Massena,New York,US
+USMSY,New Orleans,Louisiana,US
+USMTC,Mount Clemens,Michigan,US
+USMTH,Marathon,Florida,US
+USMTJ,Montrose,Colorado,US
+USMUP,Mount Prospect,Illinois,US
+USMVN,Mount Vernon,Illinois,US
+USMVO,Montevallo,Alabama,US
+USMVQ,Madisonville,Kentucky,US
+USMVW,Mount Vernon,Washington,US
+USMWA,Marion,Illinois,US
+USMWH,Moses Lake,Washington,US
+USMWL,Mineral Wells,Texas,US
+USMXL,Milton,Massachusetts,US
+USMXS,Martinsville,Indiana,US
+USMY3,Monterey,California,US
+USMYI,Mayville,Wisconsin,US
+USMYR,Myrtle Beach,South Carolina,US
+USMYX,Minden,Louisiana,US
+USMZH,Milton-Freewater,Oregon,US
+USMZN,Methuen,Massachusetts,US
+USMZZ,Marion,Indiana,US
+USNAK,Natick,Massachusetts,US
+USNBD,New Bedford,Massachusetts,US
+USNBJ,New Brunswick,New Jersey,US
+USNDZ,Steele,North Dakota,US
+USNEE,Needham,Massachusetts,US
+USNFC,Nevada City,California,US
+USNFI,Penfield,New York,US
+USNFJ,Norfolk,Massachusetts,US
+USNFL,Fallon,Nevada,US
+USNHZ,Brunswick,Maine,US
+USNJJ,Jackson,New Jersey,US
+USNLO,New London,Connecticut,US
+USNMH,Champlin,Minnesota,US
+USNMK,Newmarket,New Hampshire,US
+USNNS,Newport News,Virginia,US
+USNOC,Norwich,Connecticut,US
+USNOI,North Richland Hills,Texas,US
+USNOW,Norwell,Massachusetts,US
+USNPA,Nampa,Idaho,US
+USNPO,Newport,Oregon,US
+USNPT,Newport,Rhode Island,US
+USNPV,Naperville,Illinois,US
+USNRH,New Port Richey,Florida,US
+USNSB,New Smyrna Beach,Florida,US
+USNSX,New Castle,Colorado,US
+USNTG,Northbridge,Massachusetts,US
+USNTP,North Pole,Alaska,US
+USNTS,North Charleston,South Carolina,US
+USNUA,Nucla,Colorado,US
+USNWC,New Canaan,Connecticut,US
+USNWG,Newington,Connecticut,US
+USNWH,Newport,New Hampshire,US
+USNWN,Newton,New Jersey,US
+USNWT,New Britain,Connecticut,US
+USNXQ,Newcomerstown,Ohio,US
+USNXX,Willow Grove,Pennsylvania,US
+USNYC,New York City,New York,US
+USNYS,Newberry Springs,California,US
+USOAJ,Jacksonville,North Carolina,US
+USOAK,Oakland,California,US
+USOB2,Oak Bluffs,Massachusetts,US
+USOBT,Oakland,Maryland,US
+USOBX,Boothbay,Maine,US
+USOCF,Ocala,Florida,US
+USOCH,Nacogdoches,Texas,US
+USOCN,Oceanside,California,US
+USOCW,Washington,North Carolina,US
+USODR,Old Bridge,New Jersey,US
+USOEA,Vincennes,Indiana,US
+USOEP,Honea Path,South Carolina,US
+USOFK,Norfolk,Nebraska,US
+USOFL,O'Fallon,Missouri,US
+USOGD,Ogden,Utah,US
+USOGG,Kahului,Hawaii,US
+USOHN,Cochran,Georgia,US
+USOHZ,Shoshone,Idaho,US
+USOIG,Corning,New York,US
+USOIV,Olivia,Minnesota,US
+USOKC,Oklahoma City,Oklahoma,US
+USOKK,Kokomo,Indiana,US
+USOKM,Okmulgee,Oklahoma,US
+USOKX,Okemos,Michigan,US
+USOLB,Olathe,Kansas,US
+USOLE,Olean,New York,US
+USOLF,Wolf Point,Montana,US
+USOLM,Olympia,Washington,US
+USOLN,Orleans,Massachusetts,US
+USOLQ,Tolleson,Arizona,US
+USOLU,Columbus,Nebraska,US
+USOLY,Olney,Illinois,US
+USOMA,Omaha,Nebraska,US
+USOND,Oneida,New York,US
+USONT,Ontario,California,US
+USOPI,Opelika,Alabama,US
+USOPL,Opelousas,Louisiana,US
+USORB,Orange,Connecticut,US
+USORC,Oregon City,Oregon,US
+USORF,Norfolk,Virginia,US
+USORH,Worcester,Massachusetts,US
+USORL,Orlando,Florida,US
+USORP,Orange Park,Florida,US
+USOSB,Osage Beach,Missouri,US
+USOSD,Odessa,Texas,US
+USOSG,Oswego,Illinois,US
+USOTG,Worthington,Minnesota,US
+USOTM,Ottumwa,Iowa,US
+USOUN,Norman,Oklahoma,US
+USOVL,Overland Park,Kansas,US
+USOWB,Owensboro,Kentucky,US
+USOWD,Norwood,Massachusetts,US
+USOXB,Oxford,Massachusetts,US
+USOXD,Oxford,Ohio,US
+USOZR,Ozark,Alabama,US
+USP2C,Pinole,California,US
+USP9H,Palos Heights,Illinois,US
+USPAB,Palm Beach,Florida,US
+USPAC,Park City,Utah,US
+USPAE,Everett,Washington,US
+USPAH,Paducah,Kentucky,US
+USPAO,Palo Alto,California,US
+USPAT,Paterson,New Jersey,US
+USPBF,Pine Bluff,Arkansas,US
+USPBI,West Palm Beach,Florida,US
+USPCC,Placentia,California,US
+USPCT,Princeton,New Jersey,US
+USPD9,Paradise,California,US
+USPDT,Pendleton,Oregon,US
+USPDX,Portland,Oregon,US
+USPDY,Pittsford,New York,US
+USPED,Peabody,Massachusetts,US
+USPEH,Pelham,Georgia,US
+USPEI,Peoria,Arizona,US
+USPFN,Panama City,Florida,US
+USPFQ,Pacifica,California,US
+USPFV,Pflugerville,Texas,US
+USPGD,Punta Gorda,Florida,US
+USPGL,Pascagoula,Mississippi,US
+USPGV,Greenville,North Carolina,US
+USPHL,Philadelphia,Pennsylvania,US
+USPHX,Phoenix,Arizona,US
+USPIA,Peoria,Illinois,US
+USPIH,Pocatello,Idaho,US
+USPIL,Piscataway,New Jersey,US
+USPIR,Pierre,South Dakota,US
+USPIT,Pittsburgh,Pennsylvania,US
+USPJB,Payson,Arizona,US
+USPJV,Port Jervis,New York,US
+USPKB,Parkersburg,West Virginia,US
+USPKE,Prior Lake,Minnesota,US
+USPKF,Park Falls,Wisconsin,US
+USPKK,Pikeville,Kentucky,US
+USPLB,Plattsburgh,New York,US
+USPLD,Poland Spring,Maine,US
+USPLK,Branson,Missouri,US
+USPLZ,Plano,Texas,US
+USPMB,Pembina,North Dakota,US
+USPMD,Palm Desert,California,US
+USPMH,Portsmouth,Ohio,US
+USPNC,Ponca City,Oklahoma,US
+USPNO,Plano,Illinois,US
+USPNS,Pensacola,Florida,US
+USPOA,Port Arthur,Texas,US
+USPOF,Poplar Bluff,Missouri,US
+USPPB,Pinellas Park,Florida,US
+USPPM,Pompano Beach,Florida,US
+USPQC,Pomona,California,US
+USPQI,Presque Isle,Maine,US
+USPRC,Prescott,Arizona,US
+USPRZ,Prineville,Oregon,US
+USPS9,Preston,Idaho,US
+USPSC,Pasco,Washington,US
+USPSD,Pasadena,California,US
+USPSF,Pittsfield,Massachusetts,US
+USPSM,Portsmouth,New Hampshire,US
+USPSP,Palm Springs,California,US
+USPSV,Pottsville,Pennsylvania,US
+USPTB,Petersburg,Virginia,US
+USPTE,Portage,Michigan,US
+USPTF,Pittsfield,Maine,US
+USPTM,Portsmouth,Virginia,US
+USPTS,Pittsburg,Kansas,US
+USPTV,Porterville,California,US
+USPUB,Pueblo,Colorado,US
+USPUW,Pullman,Washington,US
+USPV4,Prescott Valley,Arizona,US
+USPVC,Provincetown,Massachusetts,US
+USPVD,Providence,Rhode Island,US
+USPVU,Provo,Utah,US
+USPWM,Portland,Maine,US
+USPWS,Prosser,Washington,US
+USPWT,Bremerton,Washington,US
+USPXM,Portales,New Mexico,US
+USPYG,Perry,Georgia,US
+USPYM,Plymouth,Massachusetts,US
+USPZL,Port Saint Lucie,Florida,US
+USQCH,Carthage,New York,US
+USQCI,Chisholm,Minnesota,US
+USQIL,Idabel,Oklahoma,US
+USQLW,Lewiston,Maine,US
+USQME,Magee,Mississippi,US
+USQOW,Owenton,Kentucky,US
+USQPW,Poway,California,US
+USQRN,Heron,Montana,US
+USQTS,Englewood,Colorado,US
+USQWK,Walker,Minnesota,US
+USRAC,Racine,Wisconsin,US
+USRAG,Raleigh,North Carolina,US
+USRAH,Rahway,New Jersey,US
+USRAI,Rainier,Oregon,US
+USRAL,Riverside,California,US
+USRAP,Rapid City,South Dakota,US
+USRAZ,Rancho Palos Verdes,California,US
+USRBC,Riviera Beach,Florida,US
+USRBG,Roseburg,Oregon,US
+USRCU,Rancho Cucamonga,California,US
+USRCZ,Rochester,Michigan,US
+USRDC,Reedley,California,US
+USRDD,Redding,California,US
+USRDG,Reading,Pennsylvania,US
+USRDH,Randolph,Massachusetts,US
+USRDK,Red Oak,Iowa,US
+USREP,Freeport,Maine,US
+USRFD,Rockford,Illinois,US
+USRFW,River Falls,Wisconsin,US
+USRGC,Rio Grande City,Texas,US
+USRGP,Borger,Texas,US
+USRHD,Riverhead,New York,US
+USRHI,Rhinelander,Wisconsin,US
+USRHM,Richmond,Kentucky,US
+USRIC,Richmond,Virginia,US
+USRID,Richmond,Indiana,US
+USRIF,Richfield,Utah,US
+USRIJ,Ringwood,New Jersey,US
+USRIL,Rifle,Colorado,US
+USRIN,Richardson,Texas,US
+USRIW,Riverton,Wyoming,US
+USRKH,Rock Hill,South Carolina,US
+USRKI,Rock Island,Illinois,US
+USRKS,Rock Springs,Wyoming,US
+USRKV,Rockville,Maryland,US
+USRLD,Richland,Washington,US
+USRLN,Red Lion,Pennsylvania,US
+USRLO,Rialto,California,US
+USRMG,Rome,Georgia,US
+USRML,Carmel,Indiana,US
+USRNO,Reno,Nevada,US
+USROA,Roanoke,Virginia,US
+USROC,Rochester,New York,US
+USROG,Rogers,Arkansas,US
+USROK,Rocky Hill,Connecticut,US
+USROM,Round Mountain,Nevada,US
+USROR,Rochester,New Hampshire,US
+USROW,Roswell,New Mexico,US
+USRRX,Round Rock,Texas,US
+USRSG,Rosenberg,Texas,US
+USRST,Rochester,Minnesota,US
+USRT7,Rutland,Massachusetts,US
+USRUI,Ruidoso,New Mexico,US
+USRUT,Rutland,Vermont,US
+USRVE,Roseville,Minnesota,US
+USRWF,Redwood Falls,Minnesota,US
+USRWI,Rocky Mount,North Carolina,US
+USRWL,Rawlins,Wyoming,US
+USRWZ,Crandon,Wisconsin,US
+USRXR,Fruitland,Idaho,US
+USRYM,Royal Oak,Michigan,US
+USRYO,Raymond,New Hampshire,US
+USRZX,Rehoboth,Massachusetts,US
+USRZZ,Roanoke Rapids,North Carolina,US
+USS2K,Cobleskill,New York,US
+USS8I,Silt,Colorado,US
+USSAC,Sacramento,California,US
+USSAF,Santa Fe,New Mexico,US
+USSAN,San Diego,California,US
+USSAT,San Antonio,Texas,US
+USSAV,Savannah,Georgia,US
+USSB9,Sublette,Kansas,US
+USSBA,Santa Barbara,California,US
+USSBN,South Bend,Indiana,US
+USSBS,Steamboat Springs,Colorado,US
+USSBT,San Bernardino,California,US
+USSBY,Salisbury,Maryland,US
+USSCE,State College,Pennsylvania,US
+USSCG,Scarsdale,New York,US
+USSCH,Schenectady,New York,US
+USSCK,Stockton,California,US
+USSCR,Scranton,Pennsylvania,US
+USSCZ,Santa Clara,California,US
+USSEA,Seattle,Washington,US
+USSEF,Sebring,Florida,US
+USSEH,Sterling Heights,Michigan,US
+USSEN,Senatobia,Mississippi,US
+USSEP,Stephenville,Texas,US
+USSES,Selma,Alabama,US
+USSFB,Sanford,Florida,US
+USSFE,Seaford,Delaware,US
+USSFL,Snowflake,Arizona,US
+USSFO,San Francisco,California,US
+USSFU,Spanish Fork,Utah,US
+USSFY,Springfield,Massachusetts,US
+USSGF,Springfield,Missouri,US
+USSGH,Springfield,Ohio,US
+USSGM,Saginaw,Michigan,US
+USSGR,Sugar Land,Texas,US
+USSHD,Staunton,Virginia,US
+USSHM,Sharon,Massachusetts,US
+USSHP,Sherman,Texas,US
+USSHR,Sheridan,Wyoming,US
+USSHU,Shrewsbury,Massachusetts,US
+USSHV,Shreveport,Louisiana,US
+USSIS,Silver Spring,Maryland,US
+USSIT,Sitka,Alaska,US
+USSJC,San Jose,California,US
+USSJJ,Sherman Oaks,California,US
+USSJR,Shirley,Massachusetts,US
+USSJT,San Angelo,Texas,US
+USSKE,Shakopee,Minnesota,US
+USSL6,Sylva,North Carolina,US
+USSLC,Salt Lake City,Utah,US
+USSLE,Salem,Oregon,US
+USSLF,Salem,Indiana,US
+USSLG,Siloam Springs,Arkansas,US
+USSLK,Saranac Lake,New York,US
+USSLN,Salina,Kansas,US
+USSLO,Salem,Illinois,US
+USSLX,Shallotte,North Carolina,US
+USSMC,San Marcos,Texas,US
+USSME,Somerset,Kentucky,US
+USSMO,Santa Monica,California,US
+USSMX,Santa Maria,California,US
+USSNA,Santa Ana,California,US
+USSNK,Snyder,Texas,US
+USSNL,Shawnee,Oklahoma,US
+USSNM,San Marcos,California,US
+USSNS,Salinas,California,US
+USSNY,Sidney,Nebraska,US
+USSOH,South Haven,Michigan,US
+USSOJ,Somerset,New Jersey,US
+USSOM,Somerville,New Jersey,US
+USSOR,Sonora,California,US
+USSOU,Stoughton,Massachusetts,US
+USSOX,South Portland,Maine,US
+USSPA,Spartanburg,South Carolina,US
+USSPF,Spearfish,South Dakota,US
+USSPI,Springfield,Illinois,US
+USSPJ,Scotch Plains,New Jersey,US
+USSPK,Sparks,Nevada,US
+USSPR,Spencer,Massachusetts,US
+USSPS,Wichita Falls,Texas,US
+USSPU,Spruce Pine,North Carolina,US
+USSPZ,Springdale,Arkansas,US
+USSQC,Selma,North Carolina,US
+USSQY,Sneedville,Tennessee,US
+USSRC,Searcy,Arkansas,US
+USSRF,San Rafael,California,US
+USSRK,Sanger,California,US
+USSRP,Searsport,Maine,US
+USSRU,Santa Cruz,California,US
+USSS3,Somerset,Massachusetts,US
+USSSC,Sumter,South Carolina,US
+USSSI,Brunswick,Georgia,US
+USSSK,Southampton,New York,US
+USSTB,Stafford,Virginia,US
+USSTK,Sterling,Colorado,US
+USSTP,Saint Paul,Minnesota,US
+USSTS,Santa Rosa,California,US
+USSTU,Stoneham,Massachusetts,US
+USSTY,Smithtown,New York,US
+USSTZ,Scottsdale,Arizona,US
+USSUA,Stuart,Florida,US
+USSUE,Sturgeon Bay,Wisconsin,US
+USSUF,Suffolk,Virginia,US
+USSUM,Stone Mountain,Georgia,US
+USSUR,Sudbury,Massachusetts,US
+USSUU,Fairfield,California,US
+USSUW,Superior,Wisconsin,US
+USSUX,Sioux City,Iowa,US
+USSVG,Suwanee,Georgia,US
+USSWC,Sandwich,Massachusetts,US
+USSWV,Summersville,West Virginia,US
+USSWW,Sweetwater,Texas,US
+USSXA,Salem,New Hampshire,US
+USSXF,San Mateo,California,US
+USSXK,Starkville,Mississippi,US
+USSYM,South Hadley,Massachusetts,US
+USSYR,Syracuse,New York,US
+USSZG,Sebastian,Florida,US
+USSZV,Southborough,Massachusetts,US
+USSZW,Southwick,Massachusetts,US
+USSZX,Scarborough,Maine,US
+USTAC,Tahoe City,California,US
+USTCC,Tucumcari,New Mexico,US
+USTCL,Tuscaloosa,Alabama,US
+USTEU,Tequesta,Florida,US
+USTEX,Texarkana,Texas,US
+USTGE,Tuskegee,Alabama,US
+USTGG,Cottage Grove,Oregon,US
+USTHF,Thompson Falls,Montana,US
+USTHT,Thornton,Colorado,US
+USTHV,York,Pennsylvania,US
+USTIW,Tacoma,Washington,US
+USTLH,Tallahassee,Florida,US
+USTLM,Tillamook,Oregon,US
+USTMC,Temecula,California,US
+USTNF,Tenafly,New Jersey,US
+USTNP,Twentynine Palms,California,US
+USTNU,Newton,Iowa,US
+USTOA,Torrance,California,US
+USTOC,Toccoa,Georgia,US
+USTOI,Troy,Alabama,US
+USTOL,Toledo,Ohio,US
+USTOP,Topeka,Kansas,US
+USTOW,Towanda,Pennsylvania,US
+USTP2,Tupper Lake,New York,US
+USTPA,Tampa,Florida,US
+USTPL,Temple,Texas,US
+USTRC,Tracy,California,US
+USTTN,Trenton,New Jersey,US
+USTUL,Tulsa,Oklahoma,US
+USTUP,Tupelo,Mississippi,US
+USTUW,Tumwater,Washington,US
+USTUZ,Tucson,Arizona,US
+USTVC,Traverse City,Michigan,US
+USTVF,Thief River Falls,Minnesota,US
+USTVI,Thomasville,Georgia,US
+USTWF,Twin Falls,Idaho,US
+USTXC,McAllen,Texas,US
+USTXO,Truro,Massachusetts,US
+USTYM,Troy,Michigan,US
+USTYR,Tyler,Texas,US
+USTYS,Knoxville,Tennessee,US
+USTZR,Tarzana,California,US
+USTZW,Tazewell,Tennessee,US
+USUAH,Acton,Massachusetts,US
+USUAI,Cleveland,Tennessee,US
+USUAN,Adams,Massachusetts,US
+USUAP,Addison,Illinois,US
+USUAU,Cookeville,Tennessee,US
+USUBE,Albany,Texas,US
+USUBN,Antigo,Wisconsin,US
+USUBQ,Columbia Heights,Minnesota,US
+USUBS,Columbus,Mississippi,US
+USUCA,Utica,New York,US
+USUFG,Chesapeake,Virginia,US
+USUFS,Eagan,Minnesota,US
+USUGN,Waukegan,Illinois,US
+USUIN,Quincy,Illinois,US
+USUJA,Franklin,Tennessee,US
+USUJK,Greensburg,Pennsylvania,US
+USUJL,Hazard,Kentucky,US
+USUJP,Hanson,Massachusetts,US
+USULE,Lake George,Colorado,US
+USUM2,Yuma,Colorado,US
+USUOX,Oxford,Mississippi,US
+USURB,Urbana,Illinois,US
+USURS,Surprise,Arizona,US
+USUST,Saint Augustine,Florida,US
+USUSY,Ulysses,Kansas,US
+USUTN,Uniontown,Pennsylvania,US
+USUUM,Abington,Massachusetts,US
+USUVA,Uvalde,Texas,US
+USUXN,Norcross,Georgia,US
+USUXO,New Rochelle,New York,US
+USUXX,Uxbridge,Massachusetts,US
+USUYJ,Steubenville,Ohio,US
+USUYK,Secaucus,New Jersey,US
+USUYN,Slidell,Louisiana,US
+USUYX,Summit,New Jersey,US
+USUZB,Somerville,Massachusetts,US
+USUZD,Tarboro,North Carolina,US
+USUZM,Wrens,Georgia,US
+USVAB,Virginia Beach,Virginia,US
+USVAC,Vail,Colorado,US
+USVAJ,Mountain View,Arkansas,US
+USVAN,Vancouver,Washington,US
+USVBR,Barre,Vermont,US
+USVCR,Beavercreek,Ohio,US
+USVCT,Victoria,Texas,US
+USVCX,Vacaville,California,US
+USVDB,Vanderbilt,Michigan,US
+USVEI,Verdi,Nevada,US
+USVEM,Vermillion,South Dakota,US
+USVIN,Vineland,New Jersey,US
+USVIS,Visalia,California,US
+USVJI,Abingdon,Virginia,US
+USVKS,Vicksburg,Mississippi,US
+USVLD,Valdosta,Georgia,US
+USVLO,Vallejo,California,US
+USVLZ,Millville,New Jersey,US
+USVNT,Ventura,California,US
+USVNY,Van Nuys,California,US
+USVRB,Vero Beach,Florida,US
+USVRE,Inverness,Florida,US
+USVSF,Springfield,Vermont,US
+USVYY,Valley City,North Dakota,US
+USW3G,West Glacier,Montana,US
+USW5R,Wray,Colorado,US
+USW6S,White Sulphur Springs,Montana,US
+USW7D,Crawford,Colorado,US
+USWAI,Waitsfield,Vermont,US
+USWAS,Washington,District of Columbia,US
+USWAT,Waterbury,Connecticut,US
+USWBE,Wilkes-Barre,Pennsylvania,US
+USWBF,West Bloomfield Township,Michigan,US
+USWBM,West Boylston,Massachusetts,US
+USWBN,Woburn,Massachusetts,US
+USWBU,Boulder,Colorado,US
+USWCS,Winchester,Indiana,US
+USWCT,West Chester,Pennsylvania,US
+USWD6,Woodstock,Virginia,US
+USWDG,Enid,Oklahoma,US
+USWEL,Wellesley,Massachusetts,US
+USWFD,Wallingford,Connecticut,US
+USWHR,Whittier,California,US
+USWHU,White House,Tennessee,US
+USWIV,Windsor,Vermont,US
+USWIY,Wainscott,New York,US
+USWJT,Wellington,Florida,US
+USWK6,Woodstock,Vermont,US
+USWKF,Wakefield,Massachusetts,US
+USWKH,Windham,New Hampshire,US
+USWKO,Weslaco,Texas,US
+USWKR,Wake Forest,North Carolina,US
+USWLM,Waltham,Massachusetts,US
+USWMC,Winnemucca,Nevada,US
+USWMH,Mountain Home,Arkansas,US
+USWMS,Williamstown,Massachusetts,US
+USWMV,Wareham,Massachusetts,US
+USWMX,West Monroe,Louisiana,US
+USWMZ,Westminster,California,US
+USWOF,Wolfforth,Texas,US
+USWOI,West Point,Georgia,US
+USWPL,Walpole,Massachusetts,US
+USWPM,West Point,Mississippi,US
+USWPR,Westport,Connecticut,US
+USWQA,Whitman,Massachusetts,US
+USWQE,Wheat Ridge,Colorado,US
+USWQV,Westlake Village,California,US
+USWRF,Wethersfield,Connecticut,US
+USWRO,Westborough,Massachusetts,US
+USWSG,Washington,Pennsylvania,US
+USWSR,Windsor,Colorado,US
+USWTB,Westbrook,Maine,US
+USWTF,Waterford Township,Michigan,US
+USWTS,White Plains,New York,US
+USWTW,Watertown,Massachusetts,US
+USWTY,Westerville,Ohio,US
+USWVI,Watsonville,California,US
+USWVJ,Warrenton,Virginia,US
+USWVL,Waterville,Maine,US
+USWVT,White River Junction,Vermont,US
+USWWD,Wildwood,New Jersey,US
+USWWF,Wildwood,Florida,US
+USWWR,Woodward,Oklahoma,US
+USWWU,West Hollywood,California,US
+USWYS,West Yellowstone,Montana,US
+USWZE,Weston,West Virginia,US
+USXAA,Alexandria,Tennessee,US
+USXAK,Alva,Oklahoma,US
+USXAL,Allen,Texas,US
+USXBL,Agawam,Massachusetts,US
+USXBU,Belvidere,New Jersey,US
+USXCZ,Belton,Texas,US
+USXDD,Burlington,North Carolina,US
+USXDT,Chatsworth,Georgia,US
+USXDZ,Camp Hill,Pennsylvania,US
+USXEA,Concord,North Carolina,US
+USXEV,Dracut,Massachusetts,US
+USXEZ,Dover,Delaware,US
+USXFE,Encinitas,California,US
+USXFG,Flower Mound,Texas,US
+USXFI,Fairmont,West Virginia,US
+USXFR,Fontana,California,US
+USXFX,Grants Pass,Oregon,US
+USXGL,Hammonton,New Jersey,US
+USXGR,Hastings,Minnesota,US
+USXGW,Germantown,Tennessee,US
+USXHF,Kirkland,Washington,US
+USXHS,Langhorne,Pennsylvania,US
+USXHV,Largo,Florida,US
+USXIH,Moorhead,Minnesota,US
+USXJD,Marion,Virginia,US
+USXJM,North Andover,Massachusetts,US
+USXJO,Northfield,Illinois,US
+USXJU,Newport,Kentucky,US
+USXKT,Pateros,Washington,US
+USXLU,Seaside,California,US
+USXLX,Stamford,Connecticut,US
+USXLY,Savage,Minnesota,US
+USXMG,Maple Grove,Minnesota,US
+USXMQ,Saratoga,California,US
+USXOK,Crockett,Texas,US
+USXSK,Shaker Heights,Ohio,US
+USXTT,Wilmette,Illinois,US
+USXVN,Silverton,Oregon,US
+USXWO,Wolcott,Connecticut,US
+USYAR,Yarmouth,Maine,US
+USYAW,Apple Valley,Minnesota,US
+USYCD,Cathedral City,California,US
+USYKM,Yakima,Washington,US
+USYKW,Yorktown,Virginia,US
+USYLA,Lakewood,Washington,US
+USYMX,Manchester,Vermont,US
+USYNG,Youngstown,Ohio,US
+USYOC,Lincoln City,Oregon,US
+USYOD,Raymond,Maine,US
+USYON,Yonkers,New York,US
+USYRN,York,Nebraska,US
+USYUB,Yuba City,California,US
+USYUM,Yuma,Arizona,US
+USYVK,Beattyville,Kentucky,US
+USZAT,Arlington,Massachusetts,US
+USZCL,Clearfield,Pennsylvania,US
+USZDE,Dolores,Colorado,US
+USZF3,Lauderdale Lakes,Florida,US
+USZGV,North Miami Beach,Florida,US
+USZHT,Hoisington,Kansas,US
+USZHV,Hanover,New Hampshire,US
+USZIV,Takoma Park,Maryland,US
+USZLR,Larchmont,New York,US
+USZLV,Longview,Texas,US
+USZMS,Sammamish,Washington,US
+USZMU,Murphy,North Carolina,US
+USZOI,Charleroi,Pennsylvania,US
+USZOR,Sarasota,Florida,US
+USZQV,Panama City Beach,Florida,US
+USZRE,Rowlett,Texas,US
+USZRY,Rye,New York,US
+USZZO,Florence,Arizona,US
+USZZV,Zanesville,Ohio,US
+UYPDP,Punta del Este,Maldonado,UY
+VE-D,Aragua,,VE
+VE-K,Lara,,VE
+VEMYC,Maracay,Aragua,VE
