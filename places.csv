@@ -304,33 +304,25 @@ CLSPP,San Pedro de la Paz,Biobio,CL
 CLYUM,Yumbel,Biobio,CL
 CLZCO,Temuco,La Araucania,CL
 CO-ANT,Antioquia,,CO
+CO-ATL,Atlantico,,CO
+CO-BOL,Bolivar,,CO
+CO-CAL,Caldas,,CO
 CO-CAU,Cauca,,CO
+CO-CES,Cesar,,CO
 CO-CHO,Choco,,CO
 CO-CUN,Cundinamarca,,CO
 CO-HUI,Huila,,CO
+CO-MAG,Magdalena,,CO
 CO-NAR,Narino,,CO
 CO-NSA,Norte de Santander,,CO
 CO-PUT,Putumayo,,CO
 CO-QUI,Quindio,,CO
+CO-RIS,Risaralda,,CO
+CO-SAP,San Andres,,CO
+CO-SUC,Sucre,,CO
+CO-TOL,Tolima,,CO
 CO-VAC,Valle del Cauca,,CO
 COAXM,Armenia,Antioquia,CO
-COBAQ,Barranquilla,Atlantico,CO
-COBOG,Bogotá,Cundinamarca,CO
-COCLO,Cali,Valle del Cauca,CO
-COCUC,Cúcuta,Norte de Santander,CO
-COIBE,Ibagué,Tolima,CO
-COMDE,Medellín,Antioquia,CO
-COMZL,Manizales,Caldas,CO
-CONVA,Neiva,Huila,CO
-COPEI,Pereira,Risaralda,CO
-COPSO,Pasto,Narino,CO
-CORRO,Rionegro,Antioquia,CO
-COSAC,San Andrés,San Andres,CO
-COSIJ,Sincelejo,Sucre,CO
-COSJC,San Jacinto,Bolivar,CO
-COSMR,Santa Marta,Magdalena,CO
-COULQ,Tuluá,Valle del Cauca,CO
-COVUP,Valledupar,Cesar,CO
 CR-C,Cartago,,CR
 CR-SJ,San Jose,,CR
 CRMTZ,San Marcos de Tarrazú,San Jose,CR
@@ -369,177 +361,91 @@ DOHIG,Higuey,La Altagracia,DO
 DOLVC,Constanza,La Vega,DO
 DOPOP,Puerto Plata,Puerto Plata,DO
 DOSTI,Santiago de los Caballeros,Santiago,DO
+EC-A,Azuay,,EC
+EC-C,Carchi,,EC
 EC-D,Orellana,,EC
+EC-E,Esmeraldas,,EC
+EC-F,Canar,,EC
 EC-G,Guayas,,EC
+EC-H,Chimborazo,,EC
+EC-I,Imbabura,,EC
 EC-L,Loja,,EC
 EC-M,Manabi,,EC
+EC-N,Napo,,EC
+EC-O,El Oro,,EC
 EC-P,Pichincha,,EC
+EC-R,Los Rios,,EC
+EC-SD,Santo Domingo de los Tsachilas,,EC
 EC-T,Tungurahua,,EC
-ECATF,Ambato,Tungurahua,EC
-ECCUE,Cuenca,Azuay,EC
-ECDUN,Durán,Guayas,EC
-ECEQC,Chone,Manabi,EC
-ECESM,Esmeraldas,Esmeraldas,EC
-ECGYE,Guayaquil,Guayas,EC
-ECIBA,Ibarra,Imbabura,EC
-ECLAM,La Maná,Cotopaxi,EC
-ECLAT,Latacunga,Cotopaxi,EC
-ECLOH,Loja,Loja,EC
-ECLTR,La Troncal,Canar,EC
-ECMCH,Machala,El Oro,EC
-ECPVO,Portoviejo,Manabi,EC
-ECQVD,Quevedo,Los Rios,EC
-ECRBA,Riobamba,Chimborazo,EC
-ECSAI,Sangolquí,Pichincha,EC
-ECSDO,Santo Domingo,Santo Domingo de los Tsachilas,EC
-ECTEN,Tena,Napo,EC
-ECTUA,Tulcán,Carchi,EC
-ECUIO,Quito,Pichincha,EC
+EC-X,Cotopaxi,,EC
 ES-A,Alicante,,ES
+ES-AB,Albacete,,ES
 ES-AL,Almería,,ES
 ES-AN,Andalucía,,ES
-ES-AR,Aragón,,ES
-ES-AS,Asturias,,ES
+ES-AV,Ávila,,ES
 ES-B,Barcelona,,ES
+ES-BA,Badajoz,,ES
 ES-BI,Bizkaia,,ES
-ES-CB,Cantabria,,ES
+ES-BU,Burgos,,ES
+ES-C,A Coruña,,ES
+ES-CA,Cádiz,,ES
+ES-CC,Cáceres,,ES
 ES-CE,Ceuta,,ES
 ES-CL,Castilla y León,,ES
 ES-CM,Castilla-La Mancha,,ES
 ES-CN,Canarias,,ES
+ES-CO,Córdoba,,ES
 ES-CR,Ciudad Real,,ES
 ES-CS,Castellón,,ES
 ES-CT,Catalunya,,ES
+ES-CU,Cuenca,,ES
 ES-EX,Extremadura,,ES
 ES-GA,Galicia,,ES
 ES-GC,Las Palmas,,ES
+ES-GI,Girona,,ES
 ES-GR,Granada,,ES
 ES-GU,Guadalajara,,ES
 ES-H,Huelva,,ES
-ES-IB,Illes Balears,,ES
+ES-HU,Huesca,,ES
 ES-J,Jaén,,ES
+ES-L,Lleida,,ES
+ES-LE,León,,ES
 ES-LO,La Rioja,,ES
-ES-MC,Murcia,,ES
-ES-MD,Madrid,,ES
-ES-NC,Navarra,,ES
+ES-LU,Lugo,,ES
+ES-M,Madrid,,ES
+ES-MA,Málaga,,ES
+ES-MU,Murcia,,ES
+ES-NA,Navarra,,ES
+ES-O,Asturias,,ES
 ES-OR,Ourense,,ES
+ES-P,Palencia,,ES
+ES-PM,Illes Balears,,ES
+ES-PO,Pontevedra,,ES
 ES-PV,País Vasco,,ES
+ES-S,Cantabria,,ES
+ES-SA,Salamanca,,ES
+ES-SE,Sevilla,,ES
+ES-SG,Segovia,,ES
+ES-SO,Soria,,ES
 ES-SS,Gipuzkoa,,ES
 ES-T,Tarragona,,ES
+ES-TE,Teruel,,ES
 ES-TF,Santa Cruz de Tenerife,,ES
+ES-TO,Toledo,,ES
+ES-V,Valencia,,ES
+ES-VA,Valladolid,,ES
 ES-VC,Valenciana,,ES
-ESADD,Aranda de Duero,Burgos,ES
-ESAGP,Málaga,Málaga,ES
-ESAHI,Alhaurín de la Torre,Málaga,ES
-ESAJR,Andújar,Jaén,ES
-ESALG,Algeciras,Cádiz,ES
-ESARF,Arafo,Santa Cruz de Tenerife,ES
-ESAVI,Ávila,Ávila,ES
-ESAZJ,Alzira,Valencia,ES
-ESBAI,Bailén,Jaén,ES
-ESBIO,Bilbao,Bizkaia,ES
-ESBOI,Bocairente,Valencia,ES
-ESBRB,Barbastro,Huesca,ES
-ESBVN,Buenavista del Norte,Santa Cruz de Tenerife,ES
-ESCBI,Cabrils,Barcelona,ES
-ESCDD,Cardedeu,Barcelona,ES
-ESCEI,Candelaria,Santa Cruz de Tenerife,ES
-ESCEU,Ceuta,Ceuta,ES
-ESCIR,Ciudad Real,Ciudad Real,ES
-ESDMJ,La Matanza de Acentejo,Santa Cruz de Tenerife,ES
-ESDRE,El Vendrell,Tarragona,ES
-ESEAS,San Sebastián,Gipuzkoa,ES
-ESECE,Elche,Valencia,ES
-ESECJ,Écija,Sevilla,ES
-ESFGL,Fuengirola,Málaga,ES
-ESFRO,Ferrol,A Coruña,ES
-ESGCH,La Guancha,Santa Cruz de Tenerife,ES
-ESGRC,Garachico,Santa Cruz de Tenerife,ES
-ESGRX,Granada,Granada,ES
-ESHEL,Hellín,Albacete,ES
-ESHUV,Huelva,Huelva,ES
-ESIDL,Icod de los Vinos,Santa Cruz de Tenerife,ES
-ESJAE,Jaén,Jaén,ES
-ESL99,La Victoria de Acentejo,Santa Cruz de Tenerife,ES
-ESLEJ,Lebrija,Sevilla,ES
-ESLGR,Logroño,La Rioja,ES
-ESLLE,Lleida,Lleida,ES
-ESLPG,Las Palmas,Santa Cruz de Tenerife,ES
-ESLSI,Los Silos,Las Palmas,ES
-ESLSL,La Seu d'Urgell,Lleida,ES
-ESMJV,Murcia,Murcia,ES
-ESMQE,Marbella,Málaga,ES
-ESMQF,Manilva,Málaga,ES
-ESMTO,Mataró,Barcelona,ES
-ESODB,Córdoba,Córdoba,ES
-ESOOE,Olot,Girona,ES
-ESPAC,Palencia,Palencia,ES
-ESPFL,Palafrugell,Girona,ES
-ESPNA,Pamplona,Navarra,ES
-ESRUS,Reus,Tarragona,ES
-ESRUZ,Puerto de la Cruz,Santa Cruz de Tenerife,ES
-ESSBA,Sanlúcar de Barrameda,Cádiz,ES
-ESSBP,Sabadell,Barcelona,ES
-ESSC4,Tegueste,Santa Cruz de Tenerife,ES
-ESSCT,Santa Cruz de Tenerife,Santa Cruz de Tenerife,ES
-ESSCX,San Cristóbal de La Laguna,Santa Cruz de Tenerife,ES
-ESSDR,Santander,Cantabria,ES
-ESSLM,Salamanca,Castilla y León,ES
-ESSUR,Santa Úrsula,Santa Cruz de Tenerife,ES
-ESTOA,Tolosa,Gipuzkoa,ES
-ESTOL,Toledo,Toledo,ES
-ESTRF,Tarifa,Cádiz,ES
-ESUBD,Úbeda,Jaén,ES
-ESVGO,Vigo,Pontevedra,ES
-ESVIC,Vic,Barcelona,ES
-ESVLL,Valladolid,Valladolid,ES
-ESYEC,Yecla,Murcia,ES
-ESZAF,Zafra,Badajoz,ES
-ESZAU,Zarautz,Gipuzkoa,ES
-ESZFP,Güimar,Santa Cruz de Tenerife,ES
-ESZHL,La Orotava,Santa Cruz de Tenerife,ES
-ESZIH,Mogán,Las Palmas,ES
-ESZIU,Ordizia,Gipuzkoa,ES
-ESZMG,Tacoronte,Santa Cruz de Tenerife,ES
-ESZMR,Zamora,Zamora,ES
+ES-VI,Álava,,ES
+ES-Z,Zaragoza,,ES
+ES-ZA,Zamora,,ES
 FI-12,Pohjanmaa,,FI
 FIKYY,Kyyjärvi,Keski-Suomi,FI
 FIVOR,Vörå,Pohjanmaa,FI
 FR-6AE,Alsace,,FR
 GB-ENG,England,,UK
-GB-KHL,Kingston upon Hull,,UK
-GB-LDS,Leeds,,UK
 GB-NIR,Northern Ireland,,UK
 GB-SCT,Scotland,,UK
 GB-WLS,Wales,,UK
-GBABD,Aberdeen,Aberdeen City,UK
-GBAYR,Ayr,South Ayrshire,UK
-GBBEL,Belfast,Belfast City,UK
-GBBGK,Basingstoke,Hampshire,UK
-GBBHM,Birmingham,Birmingham,UK
-GBBRS,Bristol,Bristol,UK
-GBBSH,Brighton,East Sussex,UK
-GBCAX,Carlisle,Cumbria,UK
-GBCDF,Cardiff,Cardiff,UK
-GBCMG,Cambridge,Cambridgeshire,UK
-GBDUN,Dundee,Dundee City,UK
-GBEDI,Edinburgh,Edinburgh,UK
-GBGDD,Guildford,Surrey,UK
-GBGLW,Glasgow,Glasgow City,UK
-GBGSY,Grimsby,North East Lincolnshire,UK
-GBLIV,Liverpool,Liverpool,UK
-GBMDT,Maidstone,Kent,UK
-GBMNC,Manchester,Manchester,UK
-GBNRW,Norwich,Norfolk,UK
-GBOXF,Oxford,Oxfordshire,UK
-GBPME,Portsmouth,Hampshire,UK
-GBPRE,Preston,Lancashire,UK
-GBRDN,Reading,Reading,UK
-GBSCA,Scarborough,North Yorkshire,UK
-GBSHE,Sheffield,Sheffield,UK
-GBSOU,Southampton,Hampshire,UK
-GBSWA,Swansea,Swansea,UK
-GBYRK,York,North Yorkshire,UK
 GE-AB,Abkhazia,,GE
 GR-B,Kentriki Makedonia,,GR
 GR-D,Ipeiros,,GR
